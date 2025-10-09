@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartMatch - AI Matching untuk UMKM & Kreator | LokalVerse</title>
+    <meta name="description" content="SmartMatch menggunakan algoritma machine learning untuk mempertemukan UMKM dengan kreator yang cocok secara otomatis.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="../src/index.css" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-white text-slate-900">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full bg-white/95 backdrop-blur-sm border-b border-slate-200 z-50">
+        <div class="container-max">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center space-x-2">
+                    <a href="../index.html" class="flex items-center space-x-2">
+                        <div class="w-8 h-8 bg-gradient-to-r from-purple-600 to-blue-600 rounded-lg flex items-center justify-center">
+                            <i class="fas fa-brain text-white text-sm"></i>
+                        </div>
+                        <span class="text-xl font-bold gradient-text">LokalVerse</span>
+                    </a>
+                </div>
+                
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="../index.html" class="text-slate-600 hover:text-purple-600 transition-colors">Beranda</a>
+                    <a href="../index.html#features" class="text-slate-600 hover:text-purple-600 transition-colors">Fitur</a>
+                    <a href="../index.html#pricing" class="text-slate-600 hover:text-purple-600 transition-colors">Paket</a>
+                    <a href="../index.html#about" class="text-slate-600 hover:text-purple-600 transition-colors">Tentang</a>
+                    <a href="../index.html#contact" class="text-slate-600 hover:text-purple-600 transition-colors">Kontak</a>
+                </div>
+                
+                <div class="flex items-center space-x-4">
+                    <a href="dashboard.html" class="btn-secondary">Demo</a>
+                    <a href="../index.html#contact" class="btn-primary">Coba Gratis</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-16 section-padding bg-gradient-to-br from-blue-50 via-white to-purple-50">
+        <div class="container-max">
+            <div class="text-center space-y-6 mb-16">
+                <div class="w-20 h-20 bg-gradient-to-r from-blue-500 to-blue-600 rounded-2xl flex items-center justify-center mx-auto">
+                    <i class="fas fa-users text-white text-3xl"></i>
+                </div>
+                <h1 class="text-4xl md:text-5xl font-bold gradient-text">SmartMatch</h1>
+                <p class="text-xl text-slate-600 max-w-3xl mx-auto">
+                    AI yang mempertemukan UMKM dengan kreator yang cocok menggunakan algoritma machine learning canggih
+                </p>
+            </div>
+            
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="space-y-8">
+                    <div class="space-y-6">
+                        <h2 class="text-3xl font-bold text-slate-800">Bagaimana SmartMatch Bekerja?</h2>
+                        
+                        <div class="space-y-4">
+                            <div class="flex items-start space-x-4">
+                                <div class="w-8 h-8 bg-blue-500 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                                    <span class="text-white font-bold text-sm">1</span>
+                                </div>
+                                <div>
+                                    <h3 class="font-semibold text-lg">Analisis Profil</h3>
+                                    <p class="text-slate-600">AI menganalisis profil UMKM dan kreator berdasarkan kategori, gaya, dan preferensi</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start space-x-4">
+                                <div class="w-8 h-8 bg-blue-500 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                                    <span class="text-white font-bold text-sm">2</span>
+                                </div>
+                                <div>
+                                    <h3 class="font-semibold text-lg">Machine Learning</h3>
+                                    <p class="text-slate-600">Algoritma ML mempelajari pola keberhasilan kolaborasi sebelumnya untuk prediksi yang akurat</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start space-x-4">
+                                <div class="w-8 h-8 bg-blue-500 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                                    <span class="text-white font-bold text-sm">3</span>
+                                </div>
+                                <div>
+                                    <h3 class="font-semibold text-lg">Smart Matching</h3>
+                                    <p class="text-slate-600">Menghasilkan rekomendasi kreator yang paling cocok dengan tingkat kompatibilitas tinggi</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="dashboard.html" class="btn-primary text-center">
+                            <i class="fas fa-play mr-2"></i>
+                            Coba Demo
+                        </a>
+                        <a href="../index.html#contact" class="btn-secondary text-center">
+                            <i class="fas fa-rocket mr-2"></i>
+                            Mulai Sekarang
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="relative">
+                    <div class="bg-white rounded-2xl shadow-2xl p-8">
+                        <h3 class="text-xl font-semibold mb-6">Contoh Hasil SmartMatch</h3>
+                        
+                        <div class="space-y-6">
+                            <div class="border border-slate-200 rounded-lg p-4">
+                                <div class="flex items-center space-x-3 mb-3">
+                                    <div class="w-10 h-10 bg-gradient-to-r from-purple-500 to-purple-600 rounded-full flex items-center justify-center">
+                                        <i class="fas fa-store text-white"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-medium text-slate-800">Keripik Renyah Lokal</h4>
+                                        <p class="text-sm text-slate-600">UMKM Makanan Tradisional</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-center justify-between">
+                                    <span class="text-sm text-slate-600">Kompatibilitas:</span>
+                                    <span class="text-sm font-medium text-green-600">95%</span>
+                                </div>
+                            </div>
+                            
+                            <div class="text-center text-slate-400">
+                                <i class="fas fa-arrow-down text-xl"></i>
+                            </div>
+                            
+                            <div class="border border-slate-200 rounded-lg p-4">
+                                <div class="flex items-center space-x-3 mb-3">
+                                    <div class="w-10 h-10 bg-gradient-to-r from-blue-500 to-blue-600 rounded-full flex items-center justify-center">
+                                        <i class="fas fa-camera text-white"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-medium text-slate-800">Sarah Photography</h4>
+                                        <p class="text-sm text-slate-600">Food Photographer</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-center justify-between">
+                                    <span class="text-sm text-slate-600">Spesialisasi:</span>
+                                    <span class="text-sm font-medium text-blue-600">Food & Lifestyle</span>
+                                </div>
+                            </div>
+                            
+                            <div class="bg-green-50 border border-green-200 rounded-lg p-4">
+                                <div class="flex items-center space-x-2 mb-2">
+                                    <i class="fas fa-check-circle text-green-500"></i>
+                                    <span class="font-medium text-green-800">Rekomendasi Terbaik</span>
+                                </div>
+                                <p class="text-sm text-green-700">
+                                    Sarah memiliki pengalaman 3 tahun dalam food photography dan telah berhasil meningkatkan penjualan produk makanan tradisional sebesar 150%.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="section-padding bg-white">
+        <div class="container-max">
+            <div class="text-center space-y-4 mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold gradient-text">Fitur Unggulan SmartMatch</h2>
+                <p class="text-xl text-slate-600 max-w-3xl mx-auto">
+                    Teknologi AI yang memahami kebutuhan dan preferensi untuk matching yang sempurna
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="card p-8 text-center">
+                    <div class="w-16 h-16 bg-gradient-to-r from-blue-500 to-blue-600 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-brain text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">Machine Learning</h3>
+                    <p class="text-slate-600">
+                        Algoritma yang terus belajar dari setiap kolaborasi untuk meningkatkan akurasi matching
+                    </p>
+                </div>
+                
+                <div class="card p-8 text-center">
+                    <div class="w-16 h-16 bg-gradient-to-r from-purple-500 to-purple-600 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-chart-line text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">Analisis Performa</h3>
+                    <p class="text-slate-600">
+                        Menganalisis track record dan performa kreator untuk memastikan kualitas kolaborasi
+                    </p>
+                </div>
+                
+                <div class="card p-8 text-center">
+                    <div class="w-16 h-16 bg-gradient-to-r from-green-500 to-green-600 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-tags text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">Kategori Matching</h3>
+                    <p class="text-slate-600">
+                        Mencocokkan berdasarkan kategori produk, gaya visual, dan target audiens
+                    </p>
+                </div>
+                
+                <div class="card p-8 text-center">
+                    <div class="w-16 h-16 bg-gradient-to-r from-orange-500 to-orange-600 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-map-marker-alt text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">Lokasi Cerdas</h3>
+                    <p class="text-slate-600">
+                        Mempertimbangkan lokasi geografis untuk kolaborasi yang efisien dan cost-effective
+                    </p>
+                </div>
+                
+                <div class="card p-8 text-center">
+                    <div class="w-16 h-16 bg-gradient-to-r from-pink-500 to-pink-600 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-star text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">Rating & Review</h3>
+                    <p class="text-slate-600">
+                        Sistem rating yang transparan untuk memastikan kualitas dan kepercayaan
+                    </p>
+                </div>
+                
+                <div class="card p-8 text-center">
+                    <div class="w-16 h-16 bg-gradient-to-r from-indigo-500 to-indigo-600 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-clock text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">Real-time Updates</h3>
+                    <p class="text-slate-600">
+                        Update rekomendasi secara real-time berdasarkan perubahan preferensi dan ketersediaan
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Matching Process Section -->
+    <section class="section-padding bg-slate-50">
+        <div class="container-max">
+            <div class="text-center space-y-4 mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold gradient-text">Proses Matching</h2>
+                <p class="text-xl text-slate-600 max-w-3xl mx-auto">
+                    Langkah-langkah yang dilakukan SmartMatch untuk menemukan pasangan kolaborasi yang sempurna
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-gradient-to-r from-blue-500 to-blue-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-user-plus text-white text-xl"></i>
+                    </div>
+                    <h3 class="font-semibold mb-2">1. Profil Analysis</h3>
+                    <p class="text-sm text-slate-600">Menganalisis profil UMKM dan kreator secara mendalam</p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-gradient-to-r from-purple-500 to-purple-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-search text-white text-xl"></i>
+                    </div>
+                    <h3 class="font-semibold mb-2">2. Pattern Recognition</h3>
+                    <p class="text-sm text-slate-600">Mengidentifikasi pola keberhasilan kolaborasi sebelumnya</p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-gradient-to-r from-green-500 to-green-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-calculator text-white text-xl"></i>
+                    </div>
+                    <h3 class="font-semibold mb-2">3. Compatibility Score</h3>
+                    <p class="text-sm text-slate-600">Menghitung skor kompatibilitas berdasarkan berbagai faktor</p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-gradient-to-r from-orange-500 to-orange-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-handshake text-white text-xl"></i>
+                    </div>
+                    <h3 class="font-semibold mb-2">4. Smart Recommendation</h3>
+                    <p class="text-sm text-slate-600">Memberikan rekomendasi terbaik dengan penjelasan detail</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Stories Section -->
+    <section class="section-padding bg-white">
+        <div class="container-max">
+            <div class="text-center space-y-4 mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold gradient-text">Kisah Sukses</h2>
+                <p class="text-xl text-slate-600 max-w-3xl mx-auto">
+                    UMKM dan kreator yang telah merasakan manfaat SmartMatch
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="card p-8">
+                    <div class="flex items-center space-x-4 mb-6">
+                        <div class="w-12 h-12 bg-purple-500 rounded-full flex items-center justify-center">
+                            <i class="fas fa-store text-white"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-semibold">Batik Sari Indah</h3>
+                            <p class="text-sm text-slate-600">UMKM Fashion</p>
+                        </div>
+                    </div>
+                    <p class="text-slate-600 mb-4">
+                        "SmartMatch membantu kami menemukan fotografer yang memahami estetika batik tradisional. Hasilnya, penjualan online meningkat 200% dalam 3 bulan."
+                    </p>
+                    <div class="flex items-center space-x-2 text-sm text-green-600">
+                        <i class="fas fa-arrow-up"></i>
+                        <span>+200% Penjualan</span>
+                    </div>
+                </div>
+                
+                <div class="card p-8">
+                    <div class="flex items-center space-x-4 mb-6">
+                        <div class="w-12 h-12 bg-blue-500 rounded-full flex items-center justify-center">
+                            <i class="fas fa-camera text-white"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-semibold">Maya Photography</h3>
+                            <p class="text-sm text-slate-600">Food Photographer</p>
+                        </div>
+                    </div>
+                    <p class="text-slate-600 mb-4">
+                        "Platform ini memberikan saya akses ke UMKM makanan yang sesuai dengan gaya fotografi saya. Sekarang saya memiliki 15 klien tetap."
+                    </p>
+                    <div class="flex items-center space-x-2 text-sm text-green-600">
+                        <i class="fas fa-users"></i>
+                        <span>15 Klien Tetap</span>
+                    </div>
+                </div>
+                
+                <div class="card p-8">
+                    <div class="flex items-center space-x-4 mb-6">
+                        <div class="w-12 h-12 bg-green-500 rounded-full flex items-center justify-center">
+                            <i class="fas fa-leaf text-white"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-semibold">Herbal Organik</h3>
+                            <p class="text-sm text-slate-600">UMKM Produk Organik</p>
+                        </div>
+                    </div>
+                    <p class="text-slate-600 mb-4">
+                        "Kreator yang direkomendasikan SmartMatch sangat memahami nilai produk organik kami. Konten yang dihasilkan sangat autentik dan menarik."
+                    </p>
+                    <div class="flex items-center space-x-2 text-sm text-green-600">
+                        <i class="fas fa-heart"></i>
+                        <span>95% Kepuasan</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section-padding bg-gradient-to-r from-blue-600 to-purple-600 text-white">
+        <div class="container-max text-center">
+            <div class="space-y-6">
+                <h2 class="text-3xl md:text-4xl font-bold">Temukan Pasangan Kolaborasi Terbaik</h2>
+                <p class="text-xl opacity-90 max-w-3xl mx-auto">
+                    Bergabunglah dengan ekosistem UMKM dan kreator yang telah merasakan manfaat SmartMatch
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="dashboard.html" class="bg-white text-blue-600 px-8 py-4 rounded-lg font-semibold hover:bg-gray-100 transition-colors">
+                        <i class="fas fa-play mr-2"></i>
+                        Coba Demo Gratis
+                    </a>
+                    <a href="../index.html#contact" class="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-blue-600 transition-colors">
+                        <i class="fas fa-rocket mr-2"></i>
+                        Mulai Sekarang
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-white">
+        <div class="container-max py-16">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="space-y-4">
+                    <div class="flex items-center space-x-2">
+                        <div class="w-8 h-8 bg-gradient-to-r from-purple-600 to-blue-600 rounded-lg flex items-center justify-center">
+                            <i class="fas fa-brain text-white text-sm"></i>
+                        </div>
+                        <span class="text-xl font-bold">LokalVerse</span>
+                    </div>
+                    <p class="text-slate-400">
+                        Platform AI yang memberdayakan UMKM dan kreator lokal untuk bertransformasi ke ranah digital.
+                    </p>
+                </div>
+                
+                <div>
+                    <h3 class="font-semibold mb-4">Platform</h3>
+                    <ul class="space-y-2 text-slate-400">
+                        <li><a href="storycrafter.html" class="hover:text-white transition-colors">StoryCrafter</a></li>
+                        <li><a href="smartmatch.html" class="hover:text-white transition-colors">SmartMatch</a></li>
+                        <li><a href="visual-studio.html" class="hover:text-white transition-colors">Visual Studio</a></li>
+                        <li><a href="trendtracker.html" class="hover:text-white transition-colors">TrendTracker</a></li>
+                        <li><a href="ai-mentor.html" class="hover:text-white transition-colors">AI Mentor</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="font-semibold mb-4">Komunitas</h3>
+                    <ul class="space-y-2 text-slate-400">
+                        <li><a href="creators.html" class="hover:text-white transition-colors">Bergabung sebagai Kreator</a></li>
+                        <li><a href="umkm.html" class="hover:text-white transition-colors">Onboarding UMKM</a></li>
+                        <li><a href="blog.html" class="hover:text-white transition-colors">Blog & Resources</a></li>
+                        <li><a href="dashboard.html" class="hover:text-white transition-colors">Dashboard Demo</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="font-semibold mb-4">Kontak</h3>
+                    <ul class="space-y-2 text-slate-400">
+                        <li>hello@lokalverse.com</li>
+                        <li>+62 21 1234 5678</li>
+                        <li>Jakarta Selatan, Indonesia</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-slate-800 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-slate-400">&copy; 2024 LokalVerse. All rights reserved.</p>
+                <div class="flex space-x-6 mt-4 md:mt-0">
+                    <a href="#" class="text-slate-400 hover:text-white transition-colors">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="#" class="text-slate-400 hover:text-white transition-colors">
+                        <i class="fab fa-facebook"></i>
+                    </a>
+                    <a href="#" class="text-slate-400 hover:text-white transition-colors">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="#" class="text-slate-400 hover:text-white transition-colors">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../src/main.js"></script>
+</body>
+</html>

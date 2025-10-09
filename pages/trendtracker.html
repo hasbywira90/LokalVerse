@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TrendTracker - AI Analisis Tren Pasar | LokalVerse</title>
+    <meta name="description" content="TrendTracker menyediakan dashboard analisis tren pasar dan rekomendasi hashtag untuk meningkatkan jangkauan konten UMKM.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="../src/index.css" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-white text-slate-900">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full bg-white/95 backdrop-blur-sm border-b border-slate-200 z-50">
+        <div class="container-max">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center space-x-2">
+                    <a href="../index.html" class="flex items-center space-x-2">
+                        <div class="w-8 h-8 bg-gradient-to-r from-purple-600 to-blue-600 rounded-lg flex items-center justify-center">
+                            <i class="fas fa-brain text-white text-sm"></i>
+                        </div>
+                        <span class="text-xl font-bold gradient-text">LokalVerse</span>
+                    </a>
+                </div>
+                
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="../index.html" class="text-slate-600 hover:text-purple-600 transition-colors">Beranda</a>
+                    <a href="../index.html#features" class="text-slate-600 hover:text-purple-600 transition-colors">Fitur</a>
+                    <a href="../index.html#pricing" class="text-slate-600 hover:text-purple-600 transition-colors">Paket</a>
+                    <a href="../index.html#about" class="text-slate-600 hover:text-purple-600 transition-colors">Tentang</a>
+                    <a href="../index.html#contact" class="text-slate-600 hover:text-purple-600 transition-colors">Kontak</a>
+                </div>
+                
+                <div class="flex items-center space-x-4">
+                    <a href="dashboard.html" class="btn-secondary">Demo</a>
+                    <a href="../index.html#contact" class="btn-primary">Coba Gratis</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-16 section-padding bg-gradient-to-br from-orange-50 via-white to-red-50">
+        <div class="container-max">
+            <div class="text-center space-y-6 mb-16">
+                <div class="w-20 h-20 bg-gradient-to-r from-orange-500 to-orange-600 rounded-2xl flex items-center justify-center mx-auto">
+                    <i class="fas fa-chart-line text-white text-3xl"></i>
+                </div>
+                <h1 class="text-4xl md:text-5xl font-bold gradient-text">TrendTracker</h1>
+                <p class="text-xl text-slate-600 max-w-3xl mx-auto">
+                    Dashboard analisis tren pasar dan rekomendasi hashtag untuk meningkatkan jangkauan konten Anda
+                </p>
+            </div>
+            
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="space-y-8">
+                    <div class="space-y-6">
+                        <h2 class="text-3xl font-bold text-slate-800">Bagaimana TrendTracker Bekerja?</h2>
+                        
+                        <div class="space-y-4">
+                            <div class="flex items-start space-x-4">
+                                <div class="w-8 h-8 bg-orange-500 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                                    <span class="text-white font-bold text-sm">1</span>
+                                </div>
+                                <div>
+                                    <h3 class="font-semibold text-lg">Data Collection</h3>
+                                    <p class="text-slate-600">Mengumpulkan data tren dari berbagai platform sosial media dan marketplace</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start space-x-4">
+                                <div class="w-8 h-8 bg-orange-500 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                                    <span class="text-white font-bold text-sm">2</span>
+                                </div>
+                                <div>
+                                    <h3 class="font-semibold text-lg">AI Analysis</h3>
+                                    <p class="text-slate-600">AI menganalisis pola tren dan mengidentifikasi peluang yang relevan dengan bisnis Anda</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start space-x-4">
+                                <div class="w-8 h-8 bg-orange-500 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                                    <span class="text-white font-bold text-sm">3</span>
+                                </div>
+                                <div>
+                                    <h3 class="font-semibold text-lg">Smart Recommendations</h3>
+                                    <p class="text-slate-600">Memberikan rekomendasi hashtag, waktu posting, dan strategi konten yang optimal</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="dashboard.html" class="btn-primary text-center">
+                            <i class="fas fa-play mr-2"></i>
+                            Coba Demo
+                        </a>
+                        <a href="../index.html#contact" class="btn-secondary text-center">
+                            <i class="fas fa-rocket mr-2"></i>
+                            Mulai Sekarang
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="relative">
+                    <div class="bg-white rounded-2xl shadow-2xl p-8">
+                        <h3 class="text-xl font-semibold mb-6">Dashboard Tren Pasar</h3>
+                        
+                        <div class="space-y-6">
+                            <!-- Trending Hashtags -->
+                            <div>
+                                <h4 class="font-medium text-slate-800 mb-3">Hashtag Trending</h4>
+                                <div class="space-y-2">
+                                    <div class="flex items-center justify-between bg-orange-50 rounded-lg p-3">
+                                        <span class="text-sm font-medium">#MakananLokal</span>
+                                        <span class="text-xs text-orange-600">+25%</span>
+                                    </div>
+                                    <div class="flex items-center justify-between bg-blue-50 rounded-lg p-3">
+                                        <span class="text-sm font-medium">#ProdukOrganik</span>
+                                        <span class="text-xs text-blue-600">+18%</span>
+                                    </div>
+                                    <div class="flex items-center justify-between bg-green-50 rounded-lg p-3">
+                                        <span class="text-sm font-medium">#Handmade</span>
+                                        <span class="text-xs text-green-600">+12%</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Market Insights -->
+                            <div>
+                                <h4 class="font-medium text-slate-800 mb-3">Market Insights</h4>
+                                <div class="bg-slate-50 rounded-lg p-4">
+                                    <div class="flex items-center space-x-2 mb-2">
+                                        <i class="fas fa-lightbulb text-yellow-500"></i>
+                                        <span class="text-sm font-medium">Peluang</span>
+                                    </div>
+                                    <p class="text-xs text-slate-600">
+                                        Konten video makanan tradisional meningkat 40% engagement. Rekomendasi: Buat konten behind-the-scenes proses pembuatan.
+                                    </p>
+                                </div>
+                            </div>
+                            
+                            <!-- Best Time to Post -->
+                            <div>
+                                <h4 class="font-medium text-slate-800 mb-3">Waktu Optimal</h4>
+                                <div class="grid grid-cols-2 gap-2 text-center">
+                                    <div class="bg-purple-50 rounded-lg p-2">
+                                        <div class="text-xs text-purple-600 font-medium">Senin</div>
+                                        <div class="text-xs text-slate-600">19:00-21:00</div>
+                                    </div>
+                                    <div class="bg-purple-50 rounded-lg p-2">
+                                        <div class="text-xs text-purple-600 font-medium">Jumat</div>
+                                        <div class="text-xs text-slate-600">18:00-20:00</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="section-padding bg-white">
+        <div class="container-max">
+            <div class="text-center space-y-4 mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold gradient-text">Fitur Unggulan TrendTracker</h2>
+                <p class="text-xl text-slate-600 max-w-3xl mx-auto">
+                    Teknologi AI yang memahami tren pasar dan memberikan insight yang actionable
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="card p-8 text-center">
+                    <div class="w-16 h-16 bg-gradient-to-r from-orange-500 to-orange-600 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-chart-bar text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">Real-time Analytics</h3>
+                    <p class="text-slate-600">
+                        Monitor tren pasar secara real-time dengan update data setiap jam untuk insight yang selalu fresh
+                    </p>
+                </div>
+                
+                <div class="card p-8 text-center">
+                    <div class="w-16 h-16 bg-gradient-to-r from-purple-500 to-purple-600 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-hashtag text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">Hashtag Intelligence</h3>
+                    <p class="text-slate-600">
+                        AI menganalisis performa hashtag dan memberikan rekomendasi yang paling efektif untuk jangkauan maksimal
+                    </p>
+                </div>
+                
+                <div class="card p-8 text-center">
+                    <div class="w-16 h-16 bg-gradient-to-r from-blue-500 to-blue-600 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-clock text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">Optimal Timing</h3>
+                    <p class="text-slate-600">
+                        Menentukan waktu posting terbaik berdasarkan analisis aktivitas audiens dan performa konten sebelumnya
+                    </p>
+                </div>
+                
+                <div class="card p-8 text-center">
+                    <div class="w-16 h-16 bg-gradient-to-r from-green-500 to-green-600 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-users text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">Audience Insights</h3>
+                    <p class="text-slate-600">
+                        Memahami demografi dan perilaku audiens untuk konten yang lebih targeted dan engaging
+                    </p>
+                </div>
+                
+                <div class="card p-8 text-center">
+                    <div class="w-16 h-16 bg-gradient-to-r from-pink-500 to-pink-600 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-competition text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">Competitor Analysis</h3>
+                    <p class="text-slate-600">
+                        Monitor strategi dan performa kompetitor untuk mengidentifikasi peluang dan gap pasar
+                    </p>
+                </div>
+                
+                <div class="card p-8 text-center">
+                    <div class="w-16 h-16 bg-gradient-to-r from-indigo-500 to-indigo-600 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-bell text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">Smart Alerts</h3>
+                    <p class="text-slate-600">
+                        Notifikasi otomatis untuk tren baru, peluang viral, dan perubahan signifikan di pasar
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dashboard Preview Section -->
+    <section class="section-padding bg-slate-50">
+        <div class="container-max">
+            <div class="text-center space-y-4 mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold gradient-text">Dashboard Tren Pasar</h2>
+                <p class="text-xl text-slate-600 max-w-3xl mx-auto">
+                    Interface yang intuitif untuk mengakses semua insight tren dan analisis pasar
+                </p>
+            </div>
+            
+            <div class="grid lg:grid-cols-2 gap-8">
+                <!-- Left Column - Charts -->
+                <div class="space-y-6">
+                    <div class="card p-6">
+                        <h3 class="font-semibold mb-4">Tren Engagement</h3>
+                        <div class="h-48 bg-gradient-to-br from-orange-100 to-red-100 rounded-lg flex items-center justify-center">
+                            <div class="text-center">
+                                <i class="fas fa-chart-line text-4xl text-orange-500 mb-2"></i>
+                                <p class="text-sm text-slate-600">Chart simulasi tren engagement</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="card p-6">
+                        <h3 class="font-semibold mb-4">Top Performing Content</h3>
+                        <div class="space-y-3">
+                            <div class="flex items-center justify-between bg-green-50 rounded-lg p-3">
+                                <div class="flex items-center space-x-3">
+                                    <div class="w-8 h-8 bg-green-500 rounded-lg"></div>
+                                    <span class="text-sm font-medium">Video Tutorial</span>
+                                </div>
+                                <span class="text-xs text-green-600">+45%</span>
+                            </div>
+                            <div class="flex items-center justify-between bg-blue-50 rounded-lg p-3">
+                                <div class="flex items-center space-x-3">
+                                    <div class="w-8 h-8 bg-blue-500 rounded-lg"></div>
+                                    <span class="text-sm font-medium">Behind the Scenes</span>
+                                </div>
+                                <span class="text-xs text-blue-600">+32%</span>
+                            </div>
+                            <div class="flex items-center justify-between bg-purple-50 rounded-lg p-3">
+                                <div class="flex items-center space-x-3">
+                                    <div class="w-8 h-8 bg-purple-500 rounded-lg"></div>
+                                    <span class="text-sm font-medium">Product Showcase</span>
+                                </div>
+                                <span class="text-xs text-purple-600">+28%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Right Column - Insights -->
+                <div class="space-y-6">
+                    <div class="card p-6">
+                        <h3 class="font-semibold mb-4">Market Insights</h3>
+                        <div class="space-y-4">
+                            <div class="bg-yellow-50 border-l-4 border-yellow-400 p-4">
+                                <div class="flex items-center space-x-2 mb-2">
+                                    <i class="fas fa-lightbulb text-yellow-500"></i>
+                                    <span class="font-medium text-yellow-800">Peluang Besar</span>
+                                </div>
+                                <p class="text-sm text-yellow-700">
+                                    Konten makanan tradisional dengan cerita keluarga meningkat 60% engagement. Rekomendasi: Buat seri konten "Resep Nenek".
+                                </p>
+                            </div>
+                            
+                            <div class="bg-blue-50 border-l-4 border-blue-400 p-4">
+                                <div class="flex items-center space-x-2 mb-2">
+                                    <i class="fas fa-trending-up text-blue-500"></i>
+                                    <span class="font-medium text-blue-800">Tren Naik</span>
+                                </div>
+                                <p class="text-sm text-blue-700">
+                                    Hashtag #ProdukLokalIndonesia sedang trending dengan 2.3M posts. Waktu terbaik posting: 19:00-21:00 WIB.
+                                </p>
+                            </div>
+                            
+                            <div class="bg-green-50 border-l-4 border-green-400 p-4">
+                                <div class="flex items-center space-x-2 mb-2">
+                                    <i class="fas fa-target text-green-500"></i>
+                                    <span class="font-medium text-green-800">Target Audience</span>
+                                </div>
+                                <p class="text-sm text-green-700">
+                                    Audiens Anda paling aktif di Instagram (45%) dan TikTok (35%). Fokus pada konten visual yang menarik.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="card p-6">
+                        <h3 class="font-semibold mb-4">Rekomendasi Hashtag</h3>
+                        <div class="space-y-3">
+                            <div class="flex flex-wrap gap-2">
+                                <span class="bg-orange-100 text-orange-800 px-3 py-1 rounded-full text-sm">#MakananLokal</span>
+                                <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">#ProdukOrganik</span>
+                                <span class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm">#Handmade</span>
+                                <span class="bg-purple-100 text-purple-800 px-3 py-1 rounded-full text-sm">#Tradisional</span>
+                                <span class="bg-pink-100 text-pink-800 px-3 py-1 rounded-full text-sm">#KualitasPremium</span>
+                            </div>
+                            <div class="text-xs text-slate-500">
+                                Rekomendasi berdasarkan analisis tren dan performa konten Anda
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Stories Section -->
+    <section class="section-padding bg-white">
+        <div class="container-max">
+            <div class="text-center space-y-4 mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold gradient-text">Kisah Sukses</h2>
+                <p class="text-xl text-slate-600 max-w-3xl mx-auto">
+                    UMKM yang telah meningkatkan jangkauan dan engagement dengan TrendTracker
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="card p-8">
+                    <div class="flex items-center space-x-4 mb-6">
+                        <div class="w-12 h-12 bg-orange-500 rounded-full flex items-center justify-center">
+                            <i class="fas fa-store text-white"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-semibold">Keripik Bu Rini</h3>
+                            <p class="text-sm text-slate-600">UMKM Makanan</p>
+                        </div>
+                    </div>
+                    <p class="text-slate-600 mb-4">
+                        "Dengan TrendTracker, kami menemukan bahwa konten video proses pembuatan keripik sangat populer. Engagement meningkat 300% dalam 2 bulan."
+                    </p>
+                    <div class="flex items-center space-x-2 text-sm text-green-600">
+                        <i class="fas fa-arrow-up"></i>
+                        <span>+300% Engagement</span>
+                    </div>
+                </div>
+                
+                <div class="card p-8">
+                    <div class="flex items-center space-x-4 mb-6">
+                        <div class="w-12 h-12 bg-blue-500 rounded-full flex items-center justify-center">
+                            <i class="fas fa-leaf text-white"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-semibold">Herbal Organik</h3>
+                            <p class="text-sm text-slate-600">UMKM Produk Organik</p>
+                        </div>
+                    </div>
+                    <p class="text-slate-600 mb-4">
+                        "Rekomendasi hashtag dari TrendTracker sangat akurat. Kami mencapai 50K followers baru dalam 3 bulan dengan strategi yang tepat."
+                    </p>
+                    <div class="flex items-center space-x-2 text-sm text-green-600">
+                        <i class="fas fa-users"></i>
+                        <span>+50K Followers</span>
+                    </div>
+                </div>
+                
+                <div class="card p-8">
+                    <div class="flex items-center space-x-4 mb-6">
+                        <div class="w-12 h-12 bg-green-500 rounded-full flex items-center justify-center">
+                            <i class="fas fa-tshirt text-white"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-semibold">Batik Modern</h3>
+                            <p class="text-sm text-slate-600">UMKM Fashion</p>
+                        </div>
+                    </div>
+                    <p class="text-slate-600 mb-4">
+                        "Analisis waktu posting yang optimal sangat membantu. Penjualan online kami meningkat 150% setelah mengikuti rekomendasi TrendTracker."
+                    </p>
+                    <div class="flex items-center space-x-2 text-sm text-green-600">
+                        <i class="fas fa-chart-line"></i>
+                        <span>+150% Penjualan</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section-padding bg-gradient-to-r from-orange-600 to-red-600 text-white">
+        <div class="container-max text-center">
+            <div class="space-y-6">
+                <h2 class="text-3xl md:text-4xl font-bold">Tingkatkan Jangkauan Konten Anda</h2>
+                <p class="text-xl opacity-90 max-w-3xl mx-auto">
+                    Dapatkan insight tren pasar yang actionable untuk strategi konten yang lebih efektif
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="dashboard.html" class="bg-white text-orange-600 px-8 py-4 rounded-lg font-semibold hover:bg-gray-100 transition-colors">
+                        <i class="fas fa-play mr-2"></i>
+                        Coba Demo Gratis
+                    </a>
+                    <a href="../index.html#contact" class="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-orange-600 transition-colors">
+                        <i class="fas fa-rocket mr-2"></i>
+                        Mulai Sekarang
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-white">
+        <div class="container-max py-16">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="space-y-4">
+                    <div class="flex items-center space-x-2">
+                        <div class="w-8 h-8 bg-gradient-to-r from-purple-600 to-blue-600 rounded-lg flex items-center justify-center">
+                            <i class="fas fa-brain text-white text-sm"></i>
+                        </div>
+                        <span class="text-xl font-bold">LokalVerse</span>
+                    </div>
+                    <p class="text-slate-400">
+                        Platform AI yang memberdayakan UMKM dan kreator lokal untuk bertransformasi ke ranah digital.
+                    </p>
+                </div>
+                
+                <div>
+                    <h3 class="font-semibold mb-4">Platform</h3>
+                    <ul class="space-y-2 text-slate-400">
+                        <li><a href="storycrafter.html" class="hover:text-white transition-colors">StoryCrafter</a></li>
+                        <li><a href="smartmatch.html" class="hover:text-white transition-colors">SmartMatch</a></li>
+                        <li><a href="visual-studio.html" class="hover:text-white transition-colors">Visual Studio</a></li>
+                        <li><a href="trendtracker.html" class="hover:text-white transition-colors">TrendTracker</a></li>
+                        <li><a href="ai-mentor.html" class="hover:text-white transition-colors">AI Mentor</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="font-semibold mb-4">Komunitas</h3>
+                    <ul class="space-y-2 text-slate-400">
+                        <li><a href="creators.html" class="hover:text-white transition-colors">Bergabung sebagai Kreator</a></li>
+                        <li><a href="umkm.html" class="hover:text-white transition-colors">Onboarding UMKM</a></li>
+                        <li><a href="blog.html" class="hover:text-white transition-colors">Blog & Resources</a></li>
+                        <li><a href="dashboard.html" class="hover:text-white transition-colors">Dashboard Demo</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="font-semibold mb-4">Kontak</h3>
+                    <ul class="space-y-2 text-slate-400">
+                        <li>hello@lokalverse.com</li>
+                        <li>+62 21 1234 5678</li>
+                        <li>Jakarta Selatan, Indonesia</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-slate-800 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-slate-400">&copy; 2024 LokalVerse. All rights reserved.</p>
+                <div class="flex space-x-6 mt-4 md:mt-0">
+                    <a href="#" class="text-slate-400 hover:text-white transition-colors">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="#" class="text-slate-400 hover:text-white transition-colors">
+                        <i class="fab fa-facebook"></i>
+                    </a>
+                    <a href="#" class="text-slate-400 hover:text-white transition-colors">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="#" class="text-slate-400 hover:text-white transition-colors">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../src/main.js"></script>
+</body>
+</html>

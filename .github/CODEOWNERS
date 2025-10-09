@@ -1,0 +1,25 @@
+# Global owners
+* @lokalverse-team
+
+# Core files
+/src/ @lokalverse-team
+/index.html @lokalverse-team
+/tailwind.config.js @lokalverse-team
+/vite.config.js @lokalverse-team
+/package.json @lokalverse-team
+
+# Documentation
+/README.md @lokalverse-team
+/CONTRIBUTING.md @lokalverse-team
+/SECURITY.md @lokalverse-team
+/LICENSE @lokalverse-team
+
+# GitHub workflows
+/.github/ @lokalverse-team
+
+# Configuration files
+/.editorconfig @lokalverse-team
+/.prettierrc @lokalverse-team
+/.eslintrc.js @lokalverse-team
+/.stylelintrc @lokalverse-team
+/.nvmrc @lokalverse-team

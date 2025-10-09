@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LokalVerse 2.0 - Where AI Empowers Local Creativity</title>
+    <meta name="description" content="Platform AI yang memberdayakan UMKM dan kreator lokal untuk bertransformasi ke ranah digital dengan teknologi kecerdasan buatan terdepan.">
+    <meta name="keywords" content="AI, UMKM, digital marketing, kreator lokal, StoryCrafter, SmartMatch, Visual Studio, TrendTracker, AI Mentor, Indonesia">
+    <meta name="author" content="LokalVerse Team">
+    <meta name="robots" content="index, follow">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://lokalverse.com/">
+    <meta property="og:title" content="LokalVerse 2.0 - Where AI Empowers Local Creativity">
+    <meta property="og:description" content="Platform AI yang memberdayakan UMKM dan kreator lokal untuk bertransformasi ke ranah digital dengan teknologi kecerdasan buatan terdepan.">
+    <meta property="og:image" content="https://lokalverse.com/images/og-image.jpg">
+    <meta property="og:locale" content="id_ID">
+    <meta property="og:site_name" content="LokalVerse">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://lokalverse.com/">
+    <meta property="twitter:title" content="LokalVerse 2.0 - Where AI Empowers Local Creativity">
+    <meta property="twitter:description" content="Platform AI yang memberdayakan UMKM dan kreator lokal untuk bertransformasi ke ranah digital dengan teknologi kecerdasan buatan terdepan.">
+    <meta property="twitter:image" content="https://lokalverse.com/images/twitter-image.jpg">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/manifest.json">
+    
+    <!-- Preconnect for performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link href="src/index.css" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "LokalVerse",
+      "url": "https://lokalverse.com",
+      "logo": "https://lokalverse.com/images/logo.png",
+      "description": "Platform AI yang memberdayakan UMKM dan kreator lokal untuk bertransformasi ke ranah digital",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Jakarta Selatan",
+        "addressCountry": "Indonesia"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+62-21-1234-5678",
+        "contactType": "customer service",
+        "email": "hello@lokalverse.com"
+      },
+      "sameAs": [
+        "https://twitter.com/lokalverse",
+        "https://facebook.com/lokalverse",
+        "https://instagram.com/lokalverse",
+        "https://linkedin.com/company/lokalverse"
+      ]
+    }
+    </script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full bg-black/60 backdrop-blur-sm border-b border-slate-800 z-50">
+        <div class="container-max">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center space-x-2">
+                    <div class="w-8 h-8 bg-gradient-to-r from-purple-600 to-blue-600 rounded-lg flex items-center justify-center">
+                        <i class="fas fa-brain text-white text-sm"></i>
+                    </div>
+                    <span class="text-xl font-bold gradient-text">LokalVerse</span>
+                </div>
+                
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="text-slate-300 hover:text-purple-400 transition-colors">Beranda</a>
+                    <a href="#features" class="text-slate-300 hover:text-purple-400 transition-colors">Fitur</a>
+                    <a href="#pricing" class="text-slate-300 hover:text-purple-400 transition-colors">Paket</a>
+                    <a href="#about" class="text-slate-300 hover:text-purple-400 transition-colors">Tentang</a>
+                    <a href="#contact" class="text-slate-300 hover:text-purple-400 transition-colors">Kontak</a>
+                    <a href="pages/blog.html" class="text-slate-300 hover:text-purple-400 transition-colors">Blog</a>
+                </div>
+                
+                <div class="flex items-center space-x-4">
+                    <a href="pages/dashboard.html" class="btn-secondary">Demo</a>
+                    <a href="#contact" class="btn-primary">Coba Gratis</a>
+                </div>
+                
+                <button class="md:hidden p-2" id="mobile-menu-btn">
+                    <i class="fas fa-bars text-slate-600"></i>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div class="md:hidden bg-black/80 border-t border-slate-800 hidden" id="mobile-menu">
+            <div class="px-4 py-4 space-y-4">
+                <a href="#home" class="block text-slate-300 hover:text-purple-400 transition-colors">Beranda</a>
+                <a href="#features" class="block text-slate-300 hover:text-purple-400 transition-colors">Fitur</a>
+                <a href="#pricing" class="block text-slate-300 hover:text-purple-400 transition-colors">Paket</a>
+                <a href="#about" class="block text-slate-300 hover:text-purple-400 transition-colors">Tentang</a>
+                <a href="#contact" class="block text-slate-300 hover:text-purple-400 transition-colors">Kontak</a>
+                <a href="pages/blog.html" class="block text-slate-300 hover:text-purple-400 transition-colors">Blog</a>
+                <div class="pt-4 space-y-2">
+                    <a href="pages/dashboard.html" class="btn-secondary w-full text-center block">Demo</a>
+                    <a href="#contact" class="btn-primary w-full text-center block">Coba Gratis</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="pt-16 min-h-screen flex items-center matrix-bg">
+        <div class="container-max">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="space-y-8">
+                    <div class="space-y-4">
+                        <h1 class="text-4xl md:text-6xl font-bold text-balance">
+                            <span class="gradient-text">AI Empowers</span><br>
+                            Local Creativity
+                        </h1>
+                        <p class="text-xl text-slate-300 leading-relaxed">
+                            Transformasi UMKM dan kreator lokal dengan teknologi AI terdepan. 
+                            Buat konten menarik, temukan kolaborasi sempurna, dan tingkatkan penjualan secara otomatis.
+                        </p>
+                    </div>
+                    
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="#contact" class="btn-primary text-center">
+                            <i class="fas fa-rocket mr-2"></i>
+                            Coba Gratis
+                        </a>
+                        <a href="#contact" class="btn-secondary text-center">
+                            <i class="fas fa-play mr-2"></i>
+                            Request Demo
+                        </a>
+                    </div>
+                    
+                    <div class="flex items-center space-x-6 text-sm text-slate-500">
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check-circle text-green-500"></i>
+                            <span>Gratis untuk mulai</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check-circle text-green-500"></i>
+                            <span>Tanpa setup kompleks</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check-circle text-green-500"></i>
+                            <span>Hasil dalam hitungan detik</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="relative">
+                    <div class="relative z-10">
+                        <div class="card p-8 space-y-6">
+                            <div class="flex items-center space-x-3">
+                                <div class="w-3 h-3 bg-red-500 rounded-full"></div>
+                                <div class="w-3 h-3 bg-yellow-500 rounded-full"></div>
+                                <div class="w-3 h-3 bg-green-500 rounded-full"></div>
+                            </div>
+                            
+                            <div class="space-y-4">
+                                <h3 class="text-lg font-semibold">AI Story Demo</h3>
+                                <div class="space-y-3">
+                                    <input type="text" id="product-name" placeholder="Masukkan nama produk Anda..." 
+                                           class="w-full px-4 py-3 bg-transparent border border-slate-700 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent text-white placeholder-slate-400">
+                                    <button onclick="generateStory()" class="w-full btn-primary">
+                                        <i class="fas fa-magic mr-2"></i>
+                                        Generate Story
+                                    </button>
+                                </div>
+                                
+                                <div id="story-result" class="hidden bg-black/40 rounded-lg p-4 border border-slate-800">
+                                    <h4 class="font-medium mb-2">Hasil AI Story:</h4>
+                                    <p id="generated-story" class="text-slate-300"></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Floating Elements -->
+                    <div class="absolute -top-4 -right-4 w-8 h-8 bg-purple-500 rounded-full animate-float"></div>
+                    <div class="absolute -bottom-4 -left-4 w-6 h-6 bg-blue-500 rounded-full animate-float" style="animation-delay: 1s;"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Features Section -->
+    <section id="features" class="section-padding">
+        <div class="container-max">
+            <div class="text-center space-y-4 mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold gradient-text">Fitur AI Unggulan</h2>
+                <p class="text-xl text-slate-300 max-w-3xl mx-auto">
+                    Teknologi kecerdasan buatan yang dirancang khusus untuk memberdayakan kreativitas lokal
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- StoryCrafter -->
+                <div class="card p-8 text-center group">
+                    <div class="w-16 h-16 bg-gradient-to-r from-purple-500 to-purple-600 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fas fa-pen-fancy text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">StoryCrafter</h3>
+                    <p class="text-slate-300 mb-6">
+                        AI yang membuat narasi promosi otomatis dengan menyesuaikan konteks budaya lokal dan target pasar Anda.
+                    </p>
+                    <a href="pages/storycrafter.html" class="text-purple-400 hover:text-purple-300 font-medium">
+                        Pelajari Lebih Lanjut <i class="fas fa-arrow-right ml-1"></i>
+                    </a>
+                </div>
+                
+                <!-- SmartMatch -->
+                <div class="card p-8 text-center group">
+                    <div class="w-16 h-16 bg-gradient-to-r from-blue-500 to-blue-600 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fas fa-users text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">SmartMatch</h3>
+                    <p class="text-slate-300 mb-6">
+                        AI yang mempertemukan UMKM dengan kreator yang cocok menggunakan algoritma machine learning canggih.
+                    </p>
+                    <a href="pages/smartmatch.html" class="text-purple-400 hover:text-purple-300 font-medium">
+                        Pelajari Lebih Lanjut <i class="fas fa-arrow-right ml-1"></i>
+                    </a>
+                </div>
+                
+                <!-- Visual Studio -->
+                <div class="card p-8 text-center group">
+                    <div class="w-16 h-16 bg-gradient-to-r from-green-500 to-green-600 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fas fa-palette text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">Visual Studio</h3>
+                    <p class="text-slate-300 mb-6">
+                        AI desain otomatis untuk visual promosi yang menarik dan profesional dalam hitungan detik.
+                    </p>
+                    <a href="pages/visual-studio.html" class="text-purple-400 hover:text-purple-300 font-medium">
+                        Pelajari Lebih Lanjut <i class="fas fa-arrow-right ml-1"></i>
+                    </a>
+                </div>
+
+                <!-- TrendTracker -->
+                <div class="card p-8 text-center group">
+                    <div class="w-16 h-16 bg-gradient-to-r from-rose-500 to-fuchsia-600 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fas fa-chart-line text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">TrendTracker</h3>
+                    <p class="text-slate-300 mb-6">
+                        Analisis tren real-time untuk strategi bisnis yang lebih tajam dan data-driven.
+                    </p>
+                    <a href="pages/trendtracker.html" class="text-purple-400 hover:text-purple-300 font-medium">
+                        Pelajari Lebih Lanjut <i class="fas fa-arrow-right ml-1"></i>
+                    </a>
+                </div>
+
+                <!-- AI Mentor -->
+                <div class="card p-8 text-center group">
+                    <div class="w-16 h-16 bg-gradient-to-r from-amber-500 to-orange-600 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fas fa-robot text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">AI Mentor</h3>
+                    <p class="text-slate-300 mb-6">
+                        Konsultan AI personal yang menjawab pertanyaan dan memberi saran strategis.
+                    </p>
+                    <a href="pages/ai-mentor.html" class="text-purple-400 hover:text-purple-300 font-medium">
+                        Pelajari Lebih Lanjut <i class="fas fa-arrow-right ml-1"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="section-padding">
+        <div class="container-max">
+            <div class="text-center space-y-4 mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold gradient-text">Paket & Harga</h2>
+                <p class="text-xl text-slate-300 max-w-3xl mx-auto">
+                    Pilih paket yang sesuai dengan kebutuhan bisnis Anda
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-4 gap-8">
+                <!-- Free Plan -->
+                <div class="card p-8 text-center">
+                    <h3 class="text-xl font-semibold mb-2">Free</h3>
+                    <div class="text-3xl font-bold mb-4">Rp 0</div>
+                    <ul class="space-y-3 mb-8 text-left">
+                        <li class="flex items-center space-x-2">
+                            <i class="fas fa-check text-green-500"></i>
+                            <span>5 AI Credits/bulan</span>
+                        </li>
+                        <li class="flex items-center space-x-2">
+                            <i class="fas fa-check text-green-500"></i>
+                            <span>1 Proyek aktif</span>
+                        </li>
+                        <li class="flex items-center space-x-2">
+                            <i class="fas fa-check text-green-500"></i>
+                            <span>Basic SmartMatch</span>
+                        </li>
+                        <li class="flex items-center space-x-2">
+                            <i class="fas fa-check text-green-500"></i>
+                            <span>Email Support</span>
+                        </li>
+                    </ul>
+                    <a href="#contact" class="btn-secondary w-full">Mulai Sekarang</a>
+                </div>
+                
+                <!-- Starter Plan -->
+                <div class="card p-8 text-center border-2 border-purple-500 relative">
+                    <div class="absolute -top-4 left-1/2 transform -translate-x-1/2">
+                        <span class="bg-purple-500 text-white px-4 py-1 rounded-full text-sm font-medium">Populer</span>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Starter</h3>
+                    <div class="text-3xl font-bold mb-4">Rp 299K<span class="text-lg text-slate-500">/bulan</span></div>
+                    <ul class="space-y-3 mb-8 text-left">
+                        <li class="flex items-center space-x-2">
+                            <i class="fas fa-check text-green-500"></i>
+                            <span>100 AI Credits/bulan</span>
+                        </li>
+                        <li class="flex items-center space-x-2">
+                            <i class="fas fa-check text-green-500"></i>
+                            <span>5 Proyek aktif</span>
+                        </li>
+                        <li class="flex items-center space-x-2">
+                            <i class="fas fa-check text-green-500"></i>
+                            <span>Priority SmartMatch</span>
+                        </li>
+                        <li class="flex items-center space-x-2">
+                            <i class="fas fa-check text-green-500"></i>
+                            <span>Chat Support</span>
+                        </li>
+                    </ul>
+                    <a href="#contact" class="btn-primary w-full">Mulai Sekarang</a>
+                </div>
+                
+                <!-- Pro Plan -->
+                <div class="card p-8 text-center">
+                    <h3 class="text-xl font-semibold mb-2">Pro</h3>
+                    <div class="text-3xl font-bold mb-4">Rp 599K<span class="text-lg text-slate-500">/bulan</span></div>
+                    <ul class="space-y-3 mb-8 text-left">
+                        <li class="flex items-center space-x-2">
+                            <i class="fas fa-check text-green-500"></i>
+                            <span>500 AI Credits/bulan</span>
+                        </li>
+                        <li class="flex items-center space-x-2">
+                            <i class="fas fa-check text-green-500"></i>
+                            <span>Unlimited Proyek</span>
+                        </li>
+                        <li class="flex items-center space-x-2">
+                            <i class="fas fa-check text-green-500"></i>
+                            <span>Advanced SmartMatch</span>
+                        </li>
+                        <li class="flex items-center space-x-2">
+                            <i class="fas fa-check text-green-500"></i>
+                            <span>Priority Support</span>
+                        </li>
+                    </ul>
+                    <a href="#contact" class="btn-secondary w-full">Mulai Sekarang</a>
+                </div>
+                
+                <!-- Enterprise Plan -->
+                <div class="card p-8 text-center">
+                    <h3 class="text-xl font-semibold mb-2">Enterprise</h3>
+                    <div class="text-3xl font-bold mb-4">Custom</div>
+                    <ul class="space-y-3 mb-8 text-left">
+                        <li class="flex items-center space-x-2">
+                            <i class="fas fa-check text-green-500"></i>
+                            <span>Unlimited AI Credits</span>
+                        </li>
+                        <li class="flex items-center space-x-2">
+                            <i class="fas fa-check text-green-500"></i>
+                            <span>Custom Integration</span>
+                        </li>
+                        <li class="flex items-center space-x-2">
+                            <i class="fas fa-check text-green-500"></i>
+                            <span>White-label Solution</span>
+                        </li>
+                        <li class="flex items-center space-x-2">
+                            <i class="fas fa-check text-green-500"></i>
+                            <span>Dedicated Support</span>
+                        </li>
+                    </ul>
+                    <a href="#contact" class="btn-secondary w-full">Hubungi Sales</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section-padding">
+        <div class="container-max">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6">
+                    <h2 class="text-3xl md:text-4xl font-bold gradient-text">Tentang LokalVerse</h2>
+                    <p class="text-lg text-slate-300 leading-relaxed">
+                        Kami percaya bahwa setiap UMKM dan kreator lokal memiliki potensi luar biasa. 
+                        Dengan teknologi AI yang tepat, mereka dapat bersaing di era digital dan mencapai kesuksesan yang berkelanjutan.
+                    </p>
+                    <p class="text-lg text-slate-300 leading-relaxed">
+                        LokalVerse 2.0 hadir sebagai solusi komprehensif yang menggabungkan kecerdasan buatan 
+                        dengan kreativitas manusia untuk menciptakan ekosistem digital yang inklusif dan berkelanjutan.
+                    </p>
+                    <div class="flex space-x-6">
+                        <div class="text-center">
+                            <div class="text-2xl font-bold gradient-text">500+</div>
+                            <div class="text-sm text-slate-600">UMKM Terdaftar</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-2xl font-bold gradient-text">1000+</div>
+                            <div class="text-sm text-slate-600">Kreator Aktif</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-2xl font-bold gradient-text">95%</div>
+                            <div class="text-sm text-slate-600">Tingkat Kepuasan</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="relative">
+                    <div class="card p-8">
+                        <div class="space-y-6">
+                            <div class="flex items-center space-x-4">
+                                <div class="w-12 h-12 bg-purple-500 rounded-full flex items-center justify-center">
+                                    <i class="fas fa-lightbulb text-white"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-semibold">Visi</h3>
+                                    <p class="text-sm text-slate-300">Menjadi platform AI terdepan untuk ekonomi kreatif lokal</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-center space-x-4">
+                                <div class="w-12 h-12 bg-blue-500 rounded-full flex items-center justify-center">
+                                    <i class="fas fa-target text-white"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-semibold">Misi</h3>
+                                    <p class="text-sm text-slate-300">Memberdayakan UMKM dan kreator dengan teknologi AI yang mudah digunakan</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-center space-x-4">
+                                <div class="w-12 h-12 bg-green-500 rounded-full flex items-center justify-center">
+                                    <i class="fas fa-heart text-white"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-semibold">Nilai</h3>
+                                    <p class="text-sm text-slate-300">Inovasi, Kolaborasi, dan Keberlanjutan</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section-padding bg-slate-50">
+        <div class="container-max">
+            <div class="text-center space-y-4 mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold gradient-text">Hubungi Kami</h2>
+                <p class="text-xl text-slate-600 max-w-3xl mx-auto">
+                    Siap memulai perjalanan digital Anda? Mari diskusikan kebutuhan bisnis Anda dengan tim kami.
+                </p>
+            </div>
+            
+            <div class="grid lg:grid-cols-2 gap-12">
+                <div class="space-y-8">
+                    <div class="space-y-6">
+                        <div class="flex items-center space-x-4">
+                            <div class="w-12 h-12 bg-purple-500 rounded-full flex items-center justify-center">
+                                <i class="fas fa-envelope text-white"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold">Email</h3>
+                                <p class="text-slate-600">hello@lokalverse.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center space-x-4">
+                            <div class="w-12 h-12 bg-blue-500 rounded-full flex items-center justify-center">
+                                <i class="fas fa-phone text-white"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold">Telepon</h3>
+                                <p class="text-slate-600">+62 21 1234 5678</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center space-x-4">
+                            <div class="w-12 h-12 bg-green-500 rounded-full flex items-center justify-center">
+                                <i class="fas fa-map-marker-alt text-white"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold">Alamat</h3>
+                                <p class="text-slate-600">Jakarta Selatan, Indonesia</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="card p-8">
+                    <form id="contact-form" class="space-y-6">
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-sm font-medium text-slate-700 mb-2">Nama Lengkap</label>
+                                <input type="text" required class="w-full px-4 py-3 border border-slate-200 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-slate-700 mb-2">Email</label>
+                                <input type="email" required class="w-full px-4 py-3 border border-slate-200 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent">
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <label class="block text-sm font-medium text-slate-700 mb-2">Peran</label>
+                            <select class="w-full px-4 py-3 border border-slate-200 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent">
+                                <option value="">Pilih peran Anda</option>
+                                <option value="umkm">UMKM</option>
+                                <option value="creator">Kreator</option>
+                                <option value="investor">Investor</option>
+                                <option value="other">Lainnya</option>
+                            </select>
+                        </div>
+                        
+                        <div>
+                            <label class="block text-sm font-medium text-slate-700 mb-2">Minat Layanan</label>
+                            <select class="w-full px-4 py-3 border border-slate-200 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent">
+                                <option value="">Pilih layanan yang diminati</option>
+                                <option value="storycrafter">StoryCrafter</option>
+                                <option value="smartmatch">SmartMatch</option>
+                                <option value="visual-studio">Visual Studio</option>
+                                <option value="trendtracker">TrendTracker</option>
+                                <option value="ai-mentor">AI Mentor</option>
+                            </select>
+                        </div>
+                        
+                        <div>
+                            <label class="block text-sm font-medium text-slate-700 mb-2">Pesan</label>
+                            <textarea rows="4" class="w-full px-4 py-3 border border-slate-200 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent" placeholder="Ceritakan kebutuhan bisnis Anda..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="w-full btn-primary">
+                            <i class="fas fa-paper-plane mr-2"></i>
+                            Kirim Pesan
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-white">
+        <div class="container-max py-16">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="space-y-4">
+                    <div class="flex items-center space-x-2">
+                        <div class="w-8 h-8 bg-gradient-to-r from-purple-600 to-blue-600 rounded-lg flex items-center justify-center">
+                            <i class="fas fa-brain text-white text-sm"></i>
+                        </div>
+                        <span class="text-xl font-bold">LokalVerse</span>
+                    </div>
+                    <p class="text-slate-400">
+                        Platform AI yang memberdayakan UMKM dan kreator lokal untuk bertransformasi ke ranah digital.
+                    </p>
+                </div>
+                
+                <div>
+                    <h3 class="font-semibold mb-4">Platform</h3>
+                    <ul class="space-y-2 text-slate-400">
+                        <li><a href="pages/storycrafter.html" class="hover:text-white transition-colors">StoryCrafter</a></li>
+                        <li><a href="pages/smartmatch.html" class="hover:text-white transition-colors">SmartMatch</a></li>
+                        <li><a href="pages/visual-studio.html" class="hover:text-white transition-colors">Visual Studio</a></li>
+                        <li><a href="pages/trendtracker.html" class="hover:text-white transition-colors">TrendTracker</a></li>
+                        <li><a href="pages/ai-mentor.html" class="hover:text-white transition-colors">AI Mentor</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="font-semibold mb-4">Komunitas</h3>
+                    <ul class="space-y-2 text-slate-400">
+                        <li><a href="pages/creators.html" class="hover:text-white transition-colors">Bergabung sebagai Kreator</a></li>
+                        <li><a href="pages/umkm.html" class="hover:text-white transition-colors">Onboarding UMKM</a></li>
+                        <li><a href="pages/blog.html" class="hover:text-white transition-colors">Blog & Resources</a></li>
+                        <li><a href="pages/dashboard.html" class="hover:text-white transition-colors">Dashboard Demo</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="font-semibold mb-4">Kontak</h3>
+                    <ul class="space-y-2 text-slate-400">
+                        <li>hello@lokalverse.com</li>
+                        <li>+62 21 1234 5678</li>
+                        <li>Jakarta Selatan, Indonesia</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-slate-800 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-slate-400">&copy; 2024 LokalVerse. All rights reserved.</p>
+                <div class="flex space-x-6 mt-4 md:mt-0">
+                    <a href="#" class="text-slate-400 hover:text-white transition-colors">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="#" class="text-slate-400 hover:text-white transition-colors">
+                        <i class="fab fa-facebook"></i>
+                    </a>
+                    <a href="#" class="text-slate-400 hover:text-white transition-colors">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="#" class="text-slate-400 hover:text-white transition-colors">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="src/main.js"></script>
+</body>
+</html>

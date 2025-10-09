@@ -1,0 +1,52 @@
+{
+  "name": "lokalverse-2.0",
+  "version": "2.0.0",
+  "description": "Platform AI yang memberdayakan UMKM dan kreator lokal untuk bertransformasi ke ranah digital",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "serve": "python -m http.server 8000",
+    "deploy": "npm run build && netlify deploy --prod --dir=dist"
+  },
+  "keywords": [
+    "AI",
+    "UMKM",
+    "digital marketing",
+    "kreator lokal",
+    "StoryCrafter",
+    "SmartMatch",
+    "Visual Studio",
+    "TrendTracker",
+    "AI Mentor",
+    "Indonesia"
+  ],
+  "author": "LokalVerse Team",
+  "license": "MIT",
+  "devDependencies": {
+    "@tailwindcss/aspect-ratio": "^0.4.2",
+    "@tailwindcss/forms": "^0.5.7",
+    "@tailwindcss/typography": "^0.5.10",
+    "autoprefixer": "^10.4.16",
+    "postcss": "^8.4.32",
+    "tailwindcss": "^3.3.6",
+    "vite": "^5.0.8"
+  },
+  "dependencies": {
+    "canvas-confetti": "^1.6.0",
+    "gsap": "^3.12.2",
+    "lottie-web": "^5.12.2",
+    "particles.js": "^2.0.0",
+    "three": "^0.158.0"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ],
+  "engines": {
+    "node": ">=16.0.0",
+    "npm": ">=8.0.0"
+  }
+}

@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UMKM Onboarding - LokalVerse</title>
+    <meta name="description" content="Panduan lengkap onboarding UMKM di LokalVerse: registrasi, unggah produk, pembuatan cerita otomatis melalui AI, hingga publikasi katalog digital.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="../src/index.css" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-white text-slate-900">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full bg-white/95 backdrop-blur-sm border-b border-slate-200 z-50">
+        <div class="container-max">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center space-x-2">
+                    <a href="../index.html" class="flex items-center space-x-2">
+                        <div class="w-8 h-8 bg-gradient-to-r from-purple-600 to-blue-600 rounded-lg flex items-center justify-center">
+                            <i class="fas fa-brain text-white text-sm"></i>
+                        </div>
+                        <span class="text-xl font-bold gradient-text">LokalVerse</span>
+                    </a>
+                </div>
+                
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="../index.html" class="text-slate-600 hover:text-purple-600 transition-colors">Beranda</a>
+                    <a href="../index.html#features" class="text-slate-600 hover:text-purple-600 transition-colors">Fitur</a>
+                    <a href="../index.html#pricing" class="text-slate-600 hover:text-purple-600 transition-colors">Paket</a>
+                    <a href="../index.html#about" class="text-slate-600 hover:text-purple-600 transition-colors">Tentang</a>
+                    <a href="../index.html#contact" class="text-slate-600 hover:text-purple-600 transition-colors">Kontak</a>
+                </div>
+                
+                <div class="flex items-center space-x-4">
+                    <a href="dashboard.html" class="btn-secondary">Demo</a>
+                    <a href="../index.html#contact" class="btn-primary">Coba Gratis</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-16 section-padding bg-gradient-to-br from-green-50 via-white to-blue-50">
+        <div class="container-max">
+            <div class="text-center space-y-6 mb-16">
+                <div class="w-20 h-20 bg-gradient-to-r from-green-500 to-green-600 rounded-2xl flex items-center justify-center mx-auto">
+                    <i class="fas fa-store text-white text-3xl"></i>
+                </div>
+                <h1 class="text-4xl md:text-5xl font-bold gradient-text">UMKM Onboarding</h1>
+                <p class="text-xl text-slate-600 max-w-3xl mx-auto">
+                    Panduan lengkap untuk memulai perjalanan digital UMKM Anda dengan teknologi AI LokalVerse
+                </p>
+            </div>
+            
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="space-y-8">
+                    <div class="space-y-6">
+                        <h2 class="text-3xl font-bold text-slate-800">Transformasi Digital UMKM</h2>
+                        
+                        <div class="space-y-4">
+                            <div class="flex items-start space-x-4">
+                                <div class="w-8 h-8 bg-green-500 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                                    <i class="fas fa-user-plus text-white text-sm"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-semibold text-lg">Registrasi Mudah</h3>
+                                    <p class="text-slate-600">Proses pendaftaran yang sederhana dan cepat dengan verifikasi otomatis</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start space-x-4">
+                                <div class="w-8 h-8 bg-green-500 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                                    <i class="fas fa-upload text-white text-sm"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-semibold text-lg">Upload Produk</h3>
+                                    <p class="text-slate-600">Unggah foto dan informasi produk dengan bantuan AI untuk optimasi otomatis</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start space-x-4">
+                                <div class="w-8 h-8 bg-green-500 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                                    <i class="fas fa-magic text-white text-sm"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-semibold text-lg">AI Story Generation</h3>
+                                    <p class="text-slate-600">AI akan membuat cerita menarik untuk setiap produk secara otomatis</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start space-x-4">
+                                <div class="w-8 h-8 bg-green-500 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                                    <i class="fas fa-globe text-white text-sm"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-semibold text-lg">Publikasi Digital</h3>
+                                    <p class="text-slate-600">Publikasikan katalog digital dan mulai menjual secara online</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="#onboarding-steps" class="btn-primary text-center">
+                            <i class="fas fa-play mr-2"></i>
+                            Mulai Onboarding
+                        </a>
+                        <a href="dashboard.html" class="btn-secondary text-center">
+                            <i class="fas fa-eye mr-2"></i>
+                            Lihat Demo
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="relative">
+                    <div class="bg-white rounded-2xl shadow-2xl p-8">
+                        <h3 class="text-xl font-semibold mb-6">Keuntungan Onboarding</h3>
+                        
+                        <div class="space-y-6">
+                            <div class="flex items-center space-x-4">
+                                <div class="w-12 h-12 bg-green-500 rounded-full flex items-center justify-center">
+                                    <i class="fas fa-rocket text-white"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-medium text-slate-800">Setup Cepat</h4>
+                                    <p class="text-sm text-slate-600">Dari registrasi hingga live dalam 30 menit</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-center space-x-4">
+                                <div class="w-12 h-12 bg-blue-500 rounded-full flex items-center justify-center">
+                                    <i class="fas fa-users text-white"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-medium text-slate-800">Koneksi Kreator</h4>
+                                    <p class="text-sm text-slate-600">Terhubung dengan kreator yang sesuai</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-center space-x-4">
+                                <div class="w-12 h-12 bg-purple-500 rounded-full flex items-center justify-center">
+                                    <i class="fas fa-chart-line text-white"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-medium text-slate-800">Analytics Real-time</h4>
+                                    <p class="text-sm text-slate-600">Monitor performa dan optimasi strategi</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-center space-x-4">
+                                <div class="w-12 h-12 bg-orange-500 rounded-full flex items-center justify-center">
+                                    <i class="fas fa-headset text-white"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-medium text-slate-800">Support 24/7</h4>
+                                    <p class="text-sm text-slate-600">Bantuan teknis dan konsultasi bisnis</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Onboarding Steps Section -->
+    <section id="onboarding-steps" class="section-padding bg-white">
+        <div class="container-max">
+            <div class="text-center space-y-4 mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold gradient-text">Langkah-langkah Onboarding</h2>
+                <p class="text-xl text-slate-600 max-w-3xl mx-auto">
+                    Proses onboarding yang mudah dan terstruktur untuk memulai perjalanan digital Anda
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-gradient-to-r from-green-500 to-green-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-white font-bold text-xl">1</span>
+                    </div>
+                    <h3 class="font-semibold mb-2">Registrasi</h3>
+                    <p class="text-sm text-slate-600 mb-4">Buat akun dengan informasi dasar bisnis Anda</p>
+                    <div class="bg-green-50 rounded-lg p-4 text-left">
+                        <ul class="text-xs text-slate-600 space-y-1">
+                            <li>• Nama bisnis</li>
+                            <li>• Alamat lengkap</li>
+                            <li>• Nomor telepon</li>
+                            <li>• Email bisnis</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-gradient-to-r from-blue-500 to-blue-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-white font-bold text-xl">2</span>
+                    </div>
+                    <h3 class="font-semibold mb-2">Upload Produk</h3>
+                    <p class="text-sm text-slate-600 mb-4">Unggah foto dan informasi produk Anda</p>
+                    <div class="bg-blue-50 rounded-lg p-4 text-left">
+                        <ul class="text-xs text-slate-600 space-y-1">
+                            <li>• Foto produk berkualitas</li>
+                            <li>• Deskripsi produk</li>
+                            <li>• Harga dan kategori</li>
+                            <li>• Stok dan variasi</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-gradient-to-r from-purple-500 to-purple-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-white font-bold text-xl">3</span>
+                    </div>
+                    <h3 class="font-semibold mb-2">AI Story Generation</h3>
+                    <p class="text-sm text-slate-600 mb-4">AI membuat cerita menarik untuk produk</p>
+                    <div class="bg-purple-50 rounded-lg p-4 text-left">
+                        <ul class="text-xs text-slate-600 space-y-1">
+                            <li>• Storytelling otomatis</li>
+                            <li>• Caption Instagram</li>
+                            <li>• Script video</li>
+                            <li>• Hashtag optimization</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-gradient-to-r from-orange-500 to-orange-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-white font-bold text-xl">4</span>
+                    </div>
+                    <h3 class="font-semibold mb-2">Publikasi</h3>
+                    <p class="text-sm text-slate-600 mb-4">Publikasikan katalog dan mulai menjual</p>
+                    <div class="bg-orange-50 rounded-lg p-4 text-left">
+                        <ul class="text-xs text-slate-600 space-y-1">
+                            <li>• Katalog digital</li>
+                            <li>• Social media ready</li>
+                            <li>• Marketplace integration</li>
+                            <li>• Analytics dashboard</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Onboarding Form -->
+    <section class="section-padding bg-slate-50">
+        <div class="container-max">
+            <div class="text-center space-y-4 mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold gradient-text">Mulai Onboarding</h2>
+                <p class="text-xl text-slate-600 max-w-3xl mx-auto">
+                    Isi formulir di bawah ini untuk memulai proses onboarding UMKM Anda
+                </p>
+            </div>
+            
+            <div class="max-w-4xl mx-auto">
+                <div class="card p-8">
+                    <form id="umkm-form" class="space-y-6">
+                        <!-- Step 1: Business Information -->
+                        <div id="step-1" class="step-content">
+                            <h3 class="text-xl font-semibold mb-6">Informasi Bisnis</h3>
+                            <div class="grid md:grid-cols-2 gap-6">
+                                <div>
+                                    <label class="block text-sm font-medium text-slate-700 mb-2">Nama Bisnis *</label>
+                                    <input type="text" required class="w-full px-4 py-3 border border-slate-200 rounded-lg focus:ring-2 focus:ring-green-500 focus:border-transparent">
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-slate-700 mb-2">Kategori Bisnis *</label>
+                                    <select required class="w-full px-4 py-3 border border-slate-200 rounded-lg focus:ring-2 focus:ring-green-500 focus:border-transparent">
+                                        <option value="">Pilih kategori</option>
+                                        <option value="food">Makanan & Minuman</option>
+                                        <option value="fashion">Fashion & Aksesoris</option>
+                                        <option value="handmade">Kerajinan & Handmade</option>
+                                        <option value="beauty">Kecantikan & Kesehatan</option>
+                                        <option value="home">Rumah & Dekorasi</option>
+                                        <option value="tech">Teknologi</option>
+                                        <option value="other">Lainnya</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-slate-700 mb-2">Alamat Lengkap *</label>
+                                    <textarea rows="3" required class="w-full px-4 py-3 border border-slate-200 rounded-lg focus:ring-2 focus:ring-green-500 focus:border-transparent"></textarea>
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-slate-700 mb-2">Kota *</label>
+                                    <select required class="w-full px-4 py-3 border border-slate-200 rounded-lg focus:ring-2 focus:ring-green-500 focus:border-transparent">
+                                        <option value="">Pilih kota</option>
+                                        <option value="jakarta">Jakarta</option>
+                                        <option value="bandung">Bandung</option>
+                                        <option value="surabaya">Surabaya</option>
+                                        <option value="yogyakarta">Yogyakarta</option>
+                                        <option value="medan">Medan</option>
+                                        <option value="other">Lainnya</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-slate-700 mb-2">Nomor Telepon *</label>
+                                    <input type="tel" required class="w-full px-4 py-3 border border-slate-200 rounded-lg focus:ring-2 focus:ring-green-500 focus:border-transparent">
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-slate-700 mb-2">Email Bisnis *</label>
+                                    <input type="email" required class="w-full px-4 py-3 border border-slate-200 rounded-lg focus:ring-2 focus:ring-green-500 focus:border-transparent">
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Step 2: Product Information -->
+                        <div id="step-2" class="step-content hidden">
+                            <h3 class="text-xl font-semibold mb-6">Informasi Produk</h3>
+                            <div class="space-y-6">
+                                <div>
+                                    <label class="block text-sm font-medium text-slate-700 mb-2">Nama Produk Utama *</label>
+                                    <input type="text" required class="w-full px-4 py-3 border border-slate-200 rounded-lg focus:ring-2 focus:ring-green-500 focus:border-transparent">
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-slate-700 mb-2">Deskripsi Produk *</label>
+                                    <textarea rows="4" required placeholder="Jelaskan produk Anda, bahan yang digunakan, cara pembuatan, dan keunggulan produk..." class="w-full px-4 py-3 border border-slate-200 rounded-lg focus:ring-2 focus:ring-green-500 focus:border-transparent"></textarea>
+                                </div>
+                                <div class="grid md:grid-cols-2 gap-6">
+                                    <div>
+                                        <label class="block text-sm font-medium text-slate-700 mb-2">Harga Produk *</label>
+                                        <input type="number" required placeholder="Contoh: 25000" class="w-full px-4 py-3 border border-slate-200 rounded-lg focus:ring-2 focus:ring-green-500 focus:border-transparent">
+                                    </div>
+                                    <div>
+                                        <label class="block text-sm font-medium text-slate-700 mb-2">Kategori Produk *</label>
+                                        <select required class="w-full px-4 py-3 border border-slate-200 rounded-lg focus:ring-2 focus:ring-green-500 focus:border-transparent">
+                                            <option value="">Pilih kategori</option>
+                                            <option value="food">Makanan</option>
+                                            <option value="drink">Minuman</option>
+                                            <option value="snack">Camilan</option>
+                                            <option value="clothing">Pakaian</option>
+                                            <option value="accessories">Aksesoris</option>
+                                            <option value="home">Produk Rumah</option>
+                                            <option value="beauty">Kecantikan</option>
+                                            <option value="other">Lainnya</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-slate-700 mb-2">Upload Foto Produk *</label>
+                                    <div class="border-2 border-dashed border-slate-300 rounded-lg p-8 text-center">
+                                        <i class="fas fa-cloud-upload-alt text-3xl text-slate-400 mb-2"></i>
+                                        <p class="text-slate-600 mb-2">Drag & drop foto produk atau klik untuk upload</p>
+                                        <p class="text-sm text-slate-500">Format: JPG, PNG (Max 5MB)</p>
+                                        <input type="file" class="hidden" id="product-photo" accept="image/*">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Step 3: Business Goals -->
+                        <div id="step-3" class="step-content hidden">
+                            <h3 class="text-xl font-semibold mb-6">Tujuan Bisnis</h3>
+                            <div class="space-y-6">
+                                <div>
+                                    <label class="block text-sm font-medium text-slate-700 mb-2">Apa tujuan utama Anda bergabung dengan LokalVerse? *</label>
+                                    <div class="space-y-3">
+                                        <label class="flex items-center p-3 border border-slate-200 rounded-lg hover:bg-green-50 cursor-pointer">
+                                            <input type="checkbox" class="mr-2" value="increase-sales">
+                                            <span class="text-sm">Meningkatkan penjualan online</span>
+                                        </label>
+                                        <label class="flex items-center p-3 border border-slate-200 rounded-lg hover:bg-green-50 cursor-pointer">
+                                            <input type="checkbox" class="mr-2" value="brand-awareness">
+                                            <span class="text-sm">Meningkatkan brand awareness</span>
+                                        </label>
+                                        <label class="flex items-center p-3 border border-slate-200 rounded-lg hover:bg-green-50 cursor-pointer">
+                                            <input type="checkbox" class="mr-2" value="digital-presence">
+                                            <span class="text-sm">Membangun kehadiran digital</span>
+                                        </label>
+                                        <label class="flex items-center p-3 border border-slate-200 rounded-lg hover:bg-green-50 cursor-pointer">
+                                            <input type="checkbox" class="mr-2" value="find-creators">
+                                            <span class="text-sm">Menemukan kreator untuk kolaborasi</span>
+                                        </label>
+                                        <label class="flex items-center p-3 border border-slate-200 rounded-lg hover:bg-green-50 cursor-pointer">
+                                            <input type="checkbox" class="mr-2" value="learn-marketing">
+                                            <span class="text-sm">Belajar digital marketing</span>
+                                        </label>
+                                    </div>
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-slate-700 mb-2">Target penjualan bulanan (opsional)</label>
+                                    <select class="w-full px-4 py-3 border border-slate-200 rounded-lg focus:ring-2 focus:ring-green-500 focus:border-transparent">
+                                        <option value="">Pilih target</option>
+                                        <option value="0-5m">Rp 0 - 5 Juta</option>
+                                        <option value="5-10m">Rp 5 - 10 Juta</option>
+                                        <option value="10-25m">Rp 10 - 25 Juta</option>
+                                        <option value="25-50m">Rp 25 - 50 Juta</option>
+                                        <option value="50m+">Rp 50 Juta+</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-slate-700 mb-2">Ceritakan tentang bisnis Anda</label>
+                                    <textarea rows="4" placeholder="Ceritakan sejarah bisnis, nilai-nilai yang dipegang, dan apa yang membuat produk Anda unik..." class="w-full px-4 py-3 border border-slate-200 rounded-lg focus:ring-2 focus:ring-green-500 focus:border-transparent"></textarea>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Navigation Buttons -->
+                        <div class="flex justify-between pt-6">
+                            <button type="button" id="prev-btn" class="btn-secondary hidden">
+                                <i class="fas fa-arrow-left mr-2"></i>
+                                Sebelumnya
+                            </button>
+                            <button type="button" id="next-btn" class="btn-primary ml-auto">
+                                Selanjutnya
+                                <i class="fas fa-arrow-right ml-2"></i>
+                            </button>
+                            <button type="submit" id="submit-btn" class="btn-primary hidden">
+                                <i class="fas fa-paper-plane mr-2"></i>
+                                Selesaikan Onboarding
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Stories Section -->
+    <section class="section-padding bg-white">
+        <div class="container-max">
+            <div class="text-center space-y-4 mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold gradient-text">UMKM yang Berhasil</h2>
+                <p class="text-xl text-slate-600 max-w-3xl mx-auto">
+                    Kisah sukses UMKM yang telah bertransformasi digital dengan LokalVerse
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="card p-8">
+                    <div class="flex items-center space-x-4 mb-6">
+                        <div class="w-12 h-12 bg-green-500 rounded-full flex items-center justify-center">
+                            <i class="fas fa-store text-white"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-semibold">Keripik Bu Sari</h3>
+                            <p class="text-sm text-slate-600">UMKM Makanan Tradisional</p>
+                        </div>
+                    </div>
+                    <p class="text-slate-600 mb-4">
+                        "Setelah onboarding di LokalVerse, penjualan online kami meningkat 300% dalam 3 bulan. AI StoryCrafter membantu membuat konten yang sangat menarik."
+                    </p>
+                    <div class="flex items-center space-x-2 text-sm text-green-600">
+                        <i class="fas fa-arrow-up"></i>
+                        <span>+300% Penjualan</span>
+                    </div>
+                </div>
+                
+                <div class="card p-8">
+                    <div class="flex items-center space-x-4 mb-6">
+                        <div class="w-12 h-12 bg-blue-500 rounded-full flex items-center justify-center">
+                            <i class="fas fa-tshirt text-white"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-semibold">Batik Modern</h3>
+                            <p class="text-sm text-slate-600">UMKM Fashion</p>
+                        </div>
+                    </div>
+                    <p class="text-slate-600 mb-4">
+                        "SmartMatch membantu kami menemukan fotografer yang tepat. Sekarang kami memiliki portofolio yang profesional dan klien dari berbagai kota."
+                    </p>
+                    <div class="flex items-center space-x-2 text-sm text-green-600">
+                        <i class="fas fa-users"></i>
+                        <span>50+ Klien Baru</span>
+                    </div>
+                </div>
+                
+                <div class="card p-8">
+                    <div class="flex items-center space-x-4 mb-6">
+                        <div class="w-12 h-12 bg-purple-500 rounded-full flex items-center justify-center">
+                            <i class="fas fa-leaf text-white"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-semibold">Herbal Organik</h3>
+                            <p class="text-sm text-slate-600">UMKM Produk Organik</p>
+                        </div>
+                    </div>
+                    <p class="text-slate-600 mb-4">
+                        "AI Mentor memberikan insight yang sangat berharga tentang digital marketing. ROI marketing kami meningkat 200% dengan strategi yang tepat."
+                    </p>
+                    <div class="flex items-center space-x-2 text-sm text-green-600">
+                        <i class="fas fa-chart-line"></i>
+                        <span>+200% ROI</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section-padding bg-gradient-to-r from-green-600 to-blue-600 text-white">
+        <div class="container-max text-center">
+            <div class="space-y-6">
+                <h2 class="text-3xl md:text-4xl font-bold">Siap Memulai Transformasi Digital?</h2>
+                <p class="text-xl opacity-90 max-w-3xl mx-auto">
+                    Bergabunglah dengan ratusan UMKM yang telah merasakan manfaat teknologi AI LokalVerse
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="#onboarding-steps" class="bg-white text-green-600 px-8 py-4 rounded-lg font-semibold hover:bg-gray-100 transition-colors">
+                        <i class="fas fa-rocket mr-2"></i>
+                        Mulai Onboarding
+                    </a>
+                    <a href="dashboard.html" class="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-green-600 transition-colors">
+                        <i class="fas fa-play mr-2"></i>
+                        Lihat Demo
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-white">
+        <div class="container-max py-16">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="space-y-4">
+                    <div class="flex items-center space-x-2">
+                        <div class="w-8 h-8 bg-gradient-to-r from-purple-600 to-blue-600 rounded-lg flex items-center justify-center">
+                            <i class="fas fa-brain text-white text-sm"></i>
+                        </div>
+                        <span class="text-xl font-bold">LokalVerse</span>
+                    </div>
+                    <p class="text-slate-400">
+                        Platform AI yang memberdayakan UMKM dan kreator lokal untuk bertransformasi ke ranah digital.
+                    </p>
+                </div>
+                
+                <div>
+                    <h3 class="font-semibold mb-4">Platform</h3>
+                    <ul class="space-y-2 text-slate-400">
+                        <li><a href="storycrafter.html" class="hover:text-white transition-colors">StoryCrafter</a></li>
+                        <li><a href="smartmatch.html" class="hover:text-white transition-colors">SmartMatch</a></li>
+                        <li><a href="visual-studio.html" class="hover:text-white transition-colors">Visual Studio</a></li>
+                        <li><a href="trendtracker.html" class="hover:text-white transition-colors">TrendTracker</a></li>
+                        <li><a href="ai-mentor.html" class="hover:text-white transition-colors">AI Mentor</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="font-semibold mb-4">Komunitas</h3>
+                    <ul class="space-y-2 text-slate-400">
+                        <li><a href="creators.html" class="hover:text-white transition-colors">Bergabung sebagai Kreator</a></li>
+                        <li><a href="umkm.html" class="hover:text-white transition-colors">Onboarding UMKM</a></li>
+                        <li><a href="blog.html" class="hover:text-white transition-colors">Blog & Resources</a></li>
+                        <li><a href="dashboard.html" class="hover:text-white transition-colors">Dashboard Demo</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="font-semibold mb-4">Kontak</h3>
+                    <ul class="space-y-2 text-slate-400">
+                        <li>hello@lokalverse.com</li>
+                        <li>+62 21 1234 5678</li>
+                        <li>Jakarta Selatan, Indonesia</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-slate-800 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-slate-400">&copy; 2024 LokalVerse. All rights reserved.</p>
+                <div class="flex space-x-6 mt-4 md:mt-0">
+                    <a href="#" class="text-slate-400 hover:text-white transition-colors">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="#" class="text-slate-400 hover:text-white transition-colors">
+                        <i class="fab fa-facebook"></i>
+                    </a>
+                    <a href="#" class="text-slate-400 hover:text-white transition-colors">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="#" class="text-slate-400 hover:text-white transition-colors">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../src/main.js"></script>
+    <script>
+        // Multi-step form functionality
+        let currentStep = 1;
+        const totalSteps = 3;
+        
+        function showStep(step) {
+            // Hide all steps
+            document.querySelectorAll('.step-content').forEach(content => {
+                content.classList.add('hidden');
+            });
+            
+            // Show current step
+            document.getElementById(`step-${step}`).classList.remove('hidden');
+            
+            // Update navigation buttons
+            const prevBtn = document.getElementById('prev-btn');
+            const nextBtn = document.getElementById('next-btn');
+            const submitBtn = document.getElementById('submit-btn');
+            
+            if (step === 1) {
+                prevBtn.classList.add('hidden');
+                nextBtn.classList.remove('hidden');
+                submitBtn.classList.add('hidden');
+            } else if (step === totalSteps) {
+                prevBtn.classList.remove('hidden');
+                nextBtn.classList.add('hidden');
+                submitBtn.classList.remove('hidden');
+            } else {
+                prevBtn.classList.remove('hidden');
+                nextBtn.classList.remove('hidden');
+                submitBtn.classList.add('hidden');
+            }
+        }
+        
+        document.getElementById('next-btn').addEventListener('click', function() {
+            if (currentStep < totalSteps) {
+                currentStep++;
+                showStep(currentStep);
+            }
+        });
+        
+        document.getElementById('prev-btn').addEventListener('click', function() {
+            if (currentStep > 1) {
+                currentStep--;
+                showStep(currentStep);
+            }
+        });
+        
+        // Form submission
+        document.getElementById('umkm-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Get form data
+            const formData = new FormData(this);
+            const data = Object.fromEntries(formData);
+            
+            // Simple validation
+            if (!data.businessName || !data.businessCategory || !data.address) {
+                alert('Mohon lengkapi semua field yang wajib diisi!');
+                return;
+            }
+            
+            // Show success message
+            alert('Terima kasih! Onboarding Anda telah berhasil. Tim kami akan segera menghubungi Anda untuk proses selanjutnya.');
+            
+            // Reset form
+            this.reset();
+            currentStep = 1;
+            showStep(currentStep);
+        });
+        
+        // Initialize first step
+        showStep(1);
+    </script>
+</body>
+</html>

@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visual Studio - AI Desain Otomatis untuk UMKM | LokalVerse</title>
+    <meta name="description" content="Visual Studio menyediakan AI desain otomatis untuk visual promosi yang menarik dan profesional dalam hitungan detik.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="../src/index.css" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-white text-slate-900">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full bg-white/95 backdrop-blur-sm border-b border-slate-200 z-50">
+        <div class="container-max">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center space-x-2">
+                    <a href="../index.html" class="flex items-center space-x-2">
+                        <div class="w-8 h-8 bg-gradient-to-r from-purple-600 to-blue-600 rounded-lg flex items-center justify-center">
+                            <i class="fas fa-brain text-white text-sm"></i>
+                        </div>
+                        <span class="text-xl font-bold gradient-text">LokalVerse</span>
+                    </a>
+                </div>
+                
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="../index.html" class="text-slate-600 hover:text-purple-600 transition-colors">Beranda</a>
+                    <a href="../index.html#features" class="text-slate-600 hover:text-purple-600 transition-colors">Fitur</a>
+                    <a href="../index.html#pricing" class="text-slate-600 hover:text-purple-600 transition-colors">Paket</a>
+                    <a href="../index.html#about" class="text-slate-600 hover:text-purple-600 transition-colors">Tentang</a>
+                    <a href="../index.html#contact" class="text-slate-600 hover:text-purple-600 transition-colors">Kontak</a>
+                </div>
+                
+                <div class="flex items-center space-x-4">
+                    <a href="dashboard.html" class="btn-secondary">Demo</a>
+                    <a href="../index.html#contact" class="btn-primary">Coba Gratis</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-16 section-padding bg-gradient-to-br from-green-50 via-white to-purple-50">
+        <div class="container-max">
+            <div class="text-center space-y-6 mb-16">
+                <div class="w-20 h-20 bg-gradient-to-r from-green-500 to-green-600 rounded-2xl flex items-center justify-center mx-auto">
+                    <i class="fas fa-palette text-white text-3xl"></i>
+                </div>
+                <h1 class="text-4xl md:text-5xl font-bold gradient-text">Visual Studio</h1>
+                <p class="text-xl text-slate-600 max-w-3xl mx-auto">
+                    AI desain otomatis untuk visual promosi yang menarik dan profesional dalam hitungan detik
+                </p>
+            </div>
+            
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="space-y-8">
+                    <div class="space-y-6">
+                        <h2 class="text-3xl font-bold text-slate-800">Bagaimana Visual Studio Bekerja?</h2>
+                        
+                        <div class="space-y-4">
+                            <div class="flex items-start space-x-4">
+                                <div class="w-8 h-8 bg-green-500 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                                    <span class="text-white font-bold text-sm">1</span>
+                                </div>
+                                <div>
+                                    <h3 class="font-semibold text-lg">Upload & Analisis</h3>
+                                    <p class="text-slate-600">Upload foto produk dan AI akan menganalisis karakteristik visual dan brand identity</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start space-x-4">
+                                <div class="w-8 h-8 bg-green-500 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                                    <span class="text-white font-bold text-sm">2</span>
+                                </div>
+                                <div>
+                                    <h3 class="font-semibold text-lg">AI Design Generation</h3>
+                                    <p class="text-slate-600">AI menghasilkan berbagai variasi desain dengan layout, warna, dan tipografi yang optimal</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start space-x-4">
+                                <div class="w-8 h-8 bg-green-500 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                                    <span class="text-white font-bold text-sm">3</span>
+                                </div>
+                                <div>
+                                    <h3 class="font-semibold text-lg">Customization & Export</h3>
+                                    <p class="text-slate-600">Pilih desain favorit, sesuaikan sesuai kebutuhan, dan export dalam berbagai format</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="dashboard.html" class="btn-primary text-center">
+                            <i class="fas fa-play mr-2"></i>
+                            Coba Demo
+                        </a>
+                        <a href="../index.html#contact" class="btn-secondary text-center">
+                            <i class="fas fa-rocket mr-2"></i>
+                            Mulai Sekarang
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="relative">
+                    <div class="bg-white rounded-2xl shadow-2xl p-8">
+                        <h3 class="text-xl font-semibold mb-6">Contoh Transformasi Visual</h3>
+                        
+                        <div class="space-y-6">
+                            <!-- Before -->
+                            <div class="text-center">
+                                <h4 class="font-medium text-slate-800 mb-3">Sebelum</h4>
+                                <div class="bg-slate-100 rounded-lg p-8 border-2 border-dashed border-slate-300">
+                                    <div class="w-16 h-16 bg-slate-300 rounded-lg mx-auto mb-3"></div>
+                                    <p class="text-sm text-slate-500">Foto produk biasa</p>
+                                </div>
+                            </div>
+                            
+                            <div class="text-center text-slate-400">
+                                <i class="fas fa-arrow-down text-xl"></i>
+                                <span class="text-sm ml-2">AI Processing</span>
+                            </div>
+                            
+                            <!-- After -->
+                            <div class="text-center">
+                                <h4 class="font-medium text-slate-800 mb-3">Sesudah</h4>
+                                <div class="bg-gradient-to-br from-purple-100 to-blue-100 rounded-lg p-6 border border-purple-200">
+                                    <div class="flex items-center space-x-3 mb-3">
+                                        <div class="w-12 h-12 bg-gradient-to-r from-purple-500 to-blue-500 rounded-lg"></div>
+                                        <div class="text-left">
+                                            <h5 class="font-semibold text-sm">Produk Premium</h5>
+                                            <p class="text-xs text-slate-600">Kualitas Terbaik</p>
+                                        </div>
+                                    </div>
+                                    <div class="flex justify-center space-x-1">
+                                        <div class="w-2 h-2 bg-yellow-400 rounded-full"></div>
+                                        <div class="w-2 h-2 bg-yellow-400 rounded-full"></div>
+                                        <div class="w-2 h-2 bg-yellow-400 rounded-full"></div>
+                                        <div class="w-2 h-2 bg-yellow-400 rounded-full"></div>
+                                        <div class="w-2 h-2 bg-yellow-400 rounded-full"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="section-padding bg-white">
+        <div class="container-max">
+            <div class="text-center space-y-4 mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold gradient-text">Fitur Unggulan Visual Studio</h2>
+                <p class="text-xl text-slate-600 max-w-3xl mx-auto">
+                    Teknologi AI yang memahami estetika dan menghasilkan desain yang profesional
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="card p-8 text-center">
+                    <div class="w-16 h-16 bg-gradient-to-r from-green-500 to-green-600 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-magic text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">Auto Design</h3>
+                    <p class="text-slate-600">
+                        AI secara otomatis menghasilkan desain yang sesuai dengan karakteristik produk dan target audiens
+                    </p>
+                </div>
+                
+                <div class="card p-8 text-center">
+                    <div class="w-16 h-16 bg-gradient-to-r from-purple-500 to-purple-600 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-palette text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">Color Harmony</h3>
+                    <p class="text-slate-600">
+                        Menggunakan teori warna untuk menciptakan kombinasi warna yang harmonis dan menarik
+                    </p>
+                </div>
+                
+                <div class="card p-8 text-center">
+                    <div class="w-16 h-16 bg-gradient-to-r from-blue-500 to-blue-600 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-font text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">Typography</h3>
+                    <p class="text-slate-600">
+                        Memilih font yang tepat dan mengatur hierarchy teks untuk readability yang optimal
+                    </p>
+                </div>
+                
+                <div class="card p-8 text-center">
+                    <div class="w-16 h-16 bg-gradient-to-r from-orange-500 to-orange-600 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-mobile-alt text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">Multi-Format</h3>
+                    <p class="text-slate-600">
+                        Menghasilkan desain dalam berbagai format untuk Instagram, Facebook, TikTok, dan platform lainnya
+                    </p>
+                </div>
+                
+                <div class="card p-8 text-center">
+                    <div class="w-16 h-16 bg-gradient-to-r from-pink-500 to-pink-600 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-edit text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">Easy Editing</h3>
+                    <p class="text-slate-600">
+                        Interface yang user-friendly untuk menyesuaikan desain sesuai dengan preferensi Anda
+                    </p>
+                </div>
+                
+                <div class="card p-8 text-center">
+                    <div class="w-16 h-16 bg-gradient-to-r from-indigo-500 to-indigo-600 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-download text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">High Quality Export</h3>
+                    <p class="text-slate-600">
+                        Export dalam resolusi tinggi untuk cetak maupun digital dengan berbagai format file
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Design Templates Section -->
+    <section class="section-padding bg-slate-50">
+        <div class="container-max">
+            <div class="text-center space-y-4 mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold gradient-text">Template Desain</h2>
+                <p class="text-xl text-slate-600 max-w-3xl mx-auto">
+                    Berbagai template yang dapat disesuaikan untuk berbagai jenis produk dan kebutuhan promosi
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="card p-6">
+                    <div class="bg-gradient-to-br from-purple-100 to-blue-100 rounded-lg p-6 mb-4">
+                        <div class="flex items-center space-x-3 mb-3">
+                            <div class="w-10 h-10 bg-gradient-to-r from-purple-500 to-blue-500 rounded-lg"></div>
+                            <div>
+                                <h4 class="font-semibold text-sm">Produk Premium</h4>
+                                <p class="text-xs text-slate-600">Elegant & Luxurious</p>
+                            </div>
+                        </div>
+                        <div class="flex justify-center space-x-1">
+                            <div class="w-2 h-2 bg-yellow-400 rounded-full"></div>
+                            <div class="w-2 h-2 bg-yellow-400 rounded-full"></div>
+                            <div class="w-2 h-2 bg-yellow-400 rounded-full"></div>
+                            <div class="w-2 h-2 bg-yellow-400 rounded-full"></div>
+                            <div class="w-2 h-2 bg-yellow-400 rounded-full"></div>
+                        </div>
+                    </div>
+                    <h3 class="font-semibold mb-2">Luxury Style</h3>
+                    <p class="text-sm text-slate-600">Template elegan untuk produk premium dengan sentuhan mewah</p>
+                </div>
+                
+                <div class="card p-6">
+                    <div class="bg-gradient-to-br from-green-100 to-emerald-100 rounded-lg p-6 mb-4">
+                        <div class="flex items-center space-x-3 mb-3">
+                            <div class="w-10 h-10 bg-gradient-to-r from-green-500 to-emerald-500 rounded-lg"></div>
+                            <div>
+                                <h4 class="font-semibold text-sm">Organik Fresh</h4>
+                                <p class="text-xs text-slate-600">Natural & Healthy</p>
+                            </div>
+                        </div>
+                        <div class="flex justify-center space-x-1">
+                            <div class="w-2 h-2 bg-green-400 rounded-full"></div>
+                            <div class="w-2 h-2 bg-green-400 rounded-full"></div>
+                            <div class="w-2 h-2 bg-green-400 rounded-full"></div>
+                            <div class="w-2 h-2 bg-green-400 rounded-full"></div>
+                            <div class="w-2 h-2 bg-green-400 rounded-full"></div>
+                        </div>
+                    </div>
+                    <h3 class="font-semibold mb-2">Natural Style</h3>
+                    <p class="text-sm text-slate-600">Template segar untuk produk organik dan natural</p>
+                </div>
+                
+                <div class="card p-6">
+                    <div class="bg-gradient-to-br from-orange-100 to-red-100 rounded-lg p-6 mb-4">
+                        <div class="flex items-center space-x-3 mb-3">
+                            <div class="w-10 h-10 bg-gradient-to-r from-orange-500 to-red-500 rounded-lg"></div>
+                            <div>
+                                <h4 class="font-semibold text-sm">Food Delicious</h4>
+                                <p class="text-xs text-slate-600">Appetizing & Warm</p>
+                            </div>
+                        </div>
+                        <div class="flex justify-center space-x-1">
+                            <div class="w-2 h-2 bg-yellow-400 rounded-full"></div>
+                            <div class="w-2 h-2 bg-yellow-400 rounded-full"></div>
+                            <div class="w-2 h-2 bg-yellow-400 rounded-full"></div>
+                            <div class="w-2 h-2 bg-yellow-400 rounded-full"></div>
+                            <div class="w-2 h-2 bg-yellow-400 rounded-full"></div>
+                        </div>
+                    </div>
+                    <h3 class="font-semibold mb-2">Food Style</h3>
+                    <p class="text-sm text-slate-600">Template hangat untuk produk makanan yang menggugah selera</p>
+                </div>
+                
+                <div class="card p-6">
+                    <div class="bg-gradient-to-br from-blue-100 to-indigo-100 rounded-lg p-6 mb-4">
+                        <div class="flex items-center space-x-3 mb-3">
+                            <div class="w-10 h-10 bg-gradient-to-r from-blue-500 to-indigo-500 rounded-lg"></div>
+                            <div>
+                                <h4 class="font-semibold text-sm">Tech Modern</h4>
+                                <p class="text-xs text-slate-600">Clean & Minimalist</p>
+                            </div>
+                        </div>
+                        <div class="flex justify-center space-x-1">
+                            <div class="w-2 h-2 bg-blue-400 rounded-full"></div>
+                            <div class="w-2 h-2 bg-blue-400 rounded-full"></div>
+                            <div class="w-2 h-2 bg-blue-400 rounded-full"></div>
+                            <div class="w-2 h-2 bg-blue-400 rounded-full"></div>
+                            <div class="w-2 h-2 bg-blue-400 rounded-full"></div>
+                        </div>
+                    </div>
+                    <h3 class="font-semibold mb-2">Modern Style</h3>
+                    <p class="text-sm text-slate-600">Template modern untuk produk teknologi dan inovatif</p>
+                </div>
+                
+                <div class="card p-6">
+                    <div class="bg-gradient-to-br from-pink-100 to-rose-100 rounded-lg p-6 mb-4">
+                        <div class="flex items-center space-x-3 mb-3">
+                            <div class="w-10 h-10 bg-gradient-to-r from-pink-500 to-rose-500 rounded-lg"></div>
+                            <div>
+                                <h4 class="font-semibold text-sm">Fashion Trendy</h4>
+                                <p class="text-xs text-slate-600">Stylish & Chic</p>
+                            </div>
+                        </div>
+                        <div class="flex justify-center space-x-1">
+                            <div class="w-2 h-2 bg-pink-400 rounded-full"></div>
+                            <div class="w-2 h-2 bg-pink-400 rounded-full"></div>
+                            <div class="w-2 h-2 bg-pink-400 rounded-full"></div>
+                            <div class="w-2 h-2 bg-pink-400 rounded-full"></div>
+                            <div class="w-2 h-2 bg-pink-400 rounded-full"></div>
+                        </div>
+                    </div>
+                    <h3 class="font-semibold mb-2">Fashion Style</h3>
+                    <p class="text-sm text-slate-600">Template trendy untuk produk fashion dan lifestyle</p>
+                </div>
+                
+                <div class="card p-6">
+                    <div class="bg-gradient-to-br from-yellow-100 to-amber-100 rounded-lg p-6 mb-4">
+                        <div class="flex items-center space-x-3 mb-3">
+                            <div class="w-10 h-10 bg-gradient-to-r from-yellow-500 to-amber-500 rounded-lg"></div>
+                            <div>
+                                <h4 class="font-semibold text-sm">Handmade Artisan</h4>
+                                <p class="text-xs text-slate-600">Artistic & Unique</p>
+                            </div>
+                        </div>
+                        <div class="flex justify-center space-x-1">
+                            <div class="w-2 h-2 bg-yellow-400 rounded-full"></div>
+                            <div class="w-2 h-2 bg-yellow-400 rounded-full"></div>
+                            <div class="w-2 h-2 bg-yellow-400 rounded-full"></div>
+                            <div class="w-2 h-2 bg-yellow-400 rounded-full"></div>
+                            <div class="w-2 h-2 bg-yellow-400 rounded-full"></div>
+                        </div>
+                    </div>
+                    <h3 class="font-semibold mb-2">Artisan Style</h3>
+                    <p class="text-sm text-slate-600">Template artistik untuk produk handmade dan kerajinan</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Before After Section -->
+    <section class="section-padding bg-white">
+        <div class="container-max">
+            <div class="text-center space-y-4 mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold gradient-text">Sebelum vs Sesudah</h2>
+                <p class="text-xl text-slate-600 max-w-3xl mx-auto">
+                    Lihat bagaimana Visual Studio mengubah foto produk biasa menjadi desain promosi yang menarik
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="text-center">
+                    <div class="bg-slate-100 rounded-lg p-8 mb-4">
+                        <div class="w-20 h-20 bg-slate-300 rounded-lg mx-auto mb-3"></div>
+                        <p class="text-sm text-slate-500">Foto produk biasa</p>
+                    </div>
+                    <h3 class="font-semibold mb-2">Sebelum</h3>
+                    <p class="text-sm text-slate-600">Foto produk tanpa editing</p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="bg-gradient-to-br from-purple-100 to-blue-100 rounded-lg p-6 mb-4 border border-purple-200">
+                        <div class="flex items-center space-x-3 mb-3">
+                            <div class="w-16 h-16 bg-gradient-to-r from-purple-500 to-blue-500 rounded-lg"></div>
+                            <div class="text-left">
+                                <h4 class="font-semibold text-sm">Produk Premium</h4>
+                                <p class="text-xs text-slate-600">Kualitas Terbaik</p>
+                            </div>
+                        </div>
+                        <div class="flex justify-center space-x-1">
+                            <div class="w-2 h-2 bg-yellow-400 rounded-full"></div>
+                            <div class="w-2 h-2 bg-yellow-400 rounded-full"></div>
+                            <div class="w-2 h-2 bg-yellow-400 rounded-full"></div>
+                            <div class="w-2 h-2 bg-yellow-400 rounded-full"></div>
+                            <div class="w-2 h-2 bg-yellow-400 rounded-full"></div>
+                        </div>
+                    </div>
+                    <h3 class="font-semibold mb-2">Sesudah</h3>
+                    <p class="text-sm text-slate-600">Desain profesional dengan AI</p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="bg-gradient-to-br from-green-100 to-emerald-100 rounded-lg p-6 mb-4 border border-green-200">
+                        <div class="flex items-center space-x-3 mb-3">
+                            <div class="w-16 h-16 bg-gradient-to-r from-green-500 to-emerald-500 rounded-lg"></div>
+                            <div class="text-left">
+                                <h4 class="font-semibold text-sm">Organik Fresh</h4>
+                                <p class="text-xs text-slate-600">100% Natural</p>
+                            </div>
+                        </div>
+                        <div class="flex justify-center space-x-1">
+                            <div class="w-2 h-2 bg-green-400 rounded-full"></div>
+                            <div class="w-2 h-2 bg-green-400 rounded-full"></div>
+                            <div class="w-2 h-2 bg-green-400 rounded-full"></div>
+                            <div class="w-2 h-2 bg-green-400 rounded-full"></div>
+                            <div class="w-2 h-2 bg-green-400 rounded-full"></div>
+                        </div>
+                    </div>
+                    <h3 class="font-semibold mb-2">Variasi</h3>
+                    <p class="text-sm text-slate-600">Multiple design options</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section-padding bg-gradient-to-r from-green-600 to-purple-600 text-white">
+        <div class="container-max text-center">
+            <div class="space-y-6">
+                <h2 class="text-3xl md:text-4xl font-bold">Tingkatkan Visual Brand Anda</h2>
+                <p class="text-xl opacity-90 max-w-3xl mx-auto">
+                    Buat desain promosi yang profesional dan menarik tanpa perlu skill desain yang mahal
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="dashboard.html" class="bg-white text-green-600 px-8 py-4 rounded-lg font-semibold hover:bg-gray-100 transition-colors">
+                        <i class="fas fa-play mr-2"></i>
+                        Coba Demo Gratis
+                    </a>
+                    <a href="../index.html#contact" class="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-green-600 transition-colors">
+                        <i class="fas fa-rocket mr-2"></i>
+                        Mulai Sekarang
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-white">
+        <div class="container-max py-16">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="space-y-4">
+                    <div class="flex items-center space-x-2">
+                        <div class="w-8 h-8 bg-gradient-to-r from-purple-600 to-blue-600 rounded-lg flex items-center justify-center">
+                            <i class="fas fa-brain text-white text-sm"></i>
+                        </div>
+                        <span class="text-xl font-bold">LokalVerse</span>
+                    </div>
+                    <p class="text-slate-400">
+                        Platform AI yang memberdayakan UMKM dan kreator lokal untuk bertransformasi ke ranah digital.
+                    </p>
+                </div>
+                
+                <div>
+                    <h3 class="font-semibold mb-4">Platform</h3>
+                    <ul class="space-y-2 text-slate-400">
+                        <li><a href="storycrafter.html" class="hover:text-white transition-colors">StoryCrafter</a></li>
+                        <li><a href="smartmatch.html" class="hover:text-white transition-colors">SmartMatch</a></li>
+                        <li><a href="visual-studio.html" class="hover:text-white transition-colors">Visual Studio</a></li>
+                        <li><a href="trendtracker.html" class="hover:text-white transition-colors">TrendTracker</a></li>
+                        <li><a href="ai-mentor.html" class="hover:text-white transition-colors">AI Mentor</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="font-semibold mb-4">Komunitas</h3>
+                    <ul class="space-y-2 text-slate-400">
+                        <li><a href="creators.html" class="hover:text-white transition-colors">Bergabung sebagai Kreator</a></li>
+                        <li><a href="umkm.html" class="hover:text-white transition-colors">Onboarding UMKM</a></li>
+                        <li><a href="blog.html" class="hover:text-white transition-colors">Blog & Resources</a></li>
+                        <li><a href="dashboard.html" class="hover:text-white transition-colors">Dashboard Demo</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="font-semibold mb-4">Kontak</h3>
+                    <ul class="space-y-2 text-slate-400">
+                        <li>hello@lokalverse.com</li>
+                        <li>+62 21 1234 5678</li>
+                        <li>Jakarta Selatan, Indonesia</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-slate-800 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-slate-400">&copy; 2024 LokalVerse. All rights reserved.</p>
+                <div class="flex space-x-6 mt-4 md:mt-0">
+                    <a href="#" class="text-slate-400 hover:text-white transition-colors">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="#" class="text-slate-400 hover:text-white transition-colors">
+                        <i class="fab fa-facebook"></i>
+                    </a>
+                    <a href="#" class="text-slate-400 hover:text-white transition-colors">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="#" class="text-slate-400 hover:text-white transition-colors">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../src/main.js"></script>
+</body>
+</html>
