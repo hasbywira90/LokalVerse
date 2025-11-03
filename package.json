@@ -38,7 +38,7 @@
     "gsap": "^3.12.2",
     "lottie-web": "^5.12.2",
     "particles.js": "^2.0.0",
-    "three": "^0.158.0"
+    "three": "^0.181.0"
   },
   "browserslist": [
     "> 1%",
